@@ -1,0 +1,363 @@
+chave,texto,valor,arquivo,filtro
+fluxo.orig.linhas,1.674,1674,fluxo_dados.csv,etapa = Arquivo original; coluna linhas
+fluxo.orig.biochar,1.548,1548,fluxo_dados.csv,etapa = Arquivo original; coluna biochar
+fluxo.orig.bio_oleo,1.338,1338,fluxo_dados.csv,etapa = Arquivo original; coluna bio_oleo
+fluxo.semrep.linhas,1.667,1667,fluxo_dados.csv,etapa = Apos retirar repeticoes; coluna linhas
+fluxo.semrep.biochar,1.544,1544,fluxo_dados.csv,etapa = Apos retirar repeticoes; coluna biochar
+fluxo.semrep.bio_oleo,1.331,1331,fluxo_dados.csv,etapa = Apos retirar repeticoes; coluna bio_oleo
+fluxo.trat.linhas,1.635,1635,fluxo_dados.csv,etapa = Base tratada; coluna linhas
+fluxo.trat.biochar,1.528,1528,fluxo_dados.csv,etapa = Base tratada; coluna biochar
+fluxo.trat.bio_oleo,1.262,1262,fluxo_dados.csv,etapa = Base tratada; coluna bio_oleo
+base.estudos,118,118,base_tratada.csv,valores distintos de study
+base.amostras,214,214,base_tratada.csv,valores distintos de sample
+base.campanhas,215,215,base_tratada.csv,valores distintos de campanha
+base.grupos,117,117,base_tratada.csv,valores distintos de group
+base.biomassas,70,70,base_tratada.csv,valores distintos de feedstock
+base.mediana_campanha,6,6.0,base_tratada.csv,mediana de linhas por campanha
+base.tmax,977,976.85,base_tratada.csv,maximo de T
+cor.R1.GFR,1,1,registro_correcoes.csv,regra = R1; campo = GFR
+cor.R1.HR,18,18,registro_correcoes.csv,regra = R1; campo = HR
+cor.R1.O,366,366,registro_correcoes.csv,regra = R1; campo = O
+cor.R1.char,6,6,registro_correcoes.csv,regra = R1; campo = char
+cor.R1.oil,3,3,registro_correcoes.csv,regra = R1; campo = oil
+cor.R2.linha,7,7,registro_correcoes.csv,regra = R2; campo = linha
+cor.R3.T,27,27,registro_correcoes.csv,regra = R3; campo = T
+cor.R4.study,48,48,registro_correcoes.csv,regra = R4; campo = study
+cor.R5.T,12,12,registro_correcoes.csv,regra = R5; campo = T
+cor.R6.T,3,3,registro_correcoes.csv,regra = R6; campo = T
+cor.R7.feedstock,15,15,registro_correcoes.csv,regra = R7; campo = feedstock
+cor.R8.char,1,1,registro_correcoes.csv,regra = R8; campo = char
+cor.R9.oil,69,69,registro_correcoes.csv,regra = R9; campo = oil
+cor.R9.sist,64,64,registro_correcoes.csv,regra = R9; motivo divergencia sistematica
+cor.R9.isol,5,5,registro_correcoes.csv,regra = R9; motivo divergencia isolada
+conc.n,288,288,concordancia_entre_extracoes.csv,numero de linhas
+conc.estudos,26,26,concordancia_entre_extracoes.csv,doi distintos
+conc.char,96,96.18055555555556,concordancia_entre_extracoes.csv,percentual com dif_char <= 2
+conc.oil,83,82.98611111111111,concordancia_entre_extracoes.csv,percentual com dif_oleo <= 2
+mae.char.0.media,"8,68",8.684710183246073,mae_por_metodo.csv,produto = char; ensaios = 0; coluna Media propria
+mae.char.0.neves,"12,42",12.42070209424084,mae_por_metodo.csv,produto = char; ensaios = 0; coluna Equacao de Neves
+mae.char.0.regra,"7,42",7.419159829842932,mae_por_metodo.csv,produto = char; ensaios = 0; coluna Regra termica
+mae.char.0.cat,"5,92",5.924278717277487,mae_por_metodo.csv,produto = char; ensaios = 0; coluna CatBoost
+mae.char.0.misto,"6,58",6.575549227748692,mae_por_metodo.csv,produto = char; ensaios = 0; coluna CatBoost de efeitos mistos
+mae.char.0.hts,"5,94",5.944596295811518,mae_por_metodo.csv,produto = char; ensaios = 0; coluna HTS
+mae.char.0.comb,"6,02",6.024927879581152,mae_por_metodo.csv,produto = char; ensaios = 0; coluna HTS + CatBoost
+mae.char.1.media,"7,00",6.9958767817817815,mae_por_metodo.csv,produto = char; ensaios = 1; coluna Media propria
+mae.char.1.neves,"4,91",4.913854589589589,mae_por_metodo.csv,produto = char; ensaios = 1; coluna Equacao de Neves
+mae.char.1.regra,"4,44",4.439703723723724,mae_por_metodo.csv,produto = char; ensaios = 1; coluna Regra termica
+mae.char.1.cat,"4,63",4.632730995995996,mae_por_metodo.csv,produto = char; ensaios = 1; coluna CatBoost
+mae.char.1.misto,"4,56",4.557880745745745,mae_por_metodo.csv,produto = char; ensaios = 1; coluna CatBoost de efeitos mistos
+mae.char.1.hts,"4,50",4.503865135135135,mae_por_metodo.csv,produto = char; ensaios = 1; coluna HTS
+mae.char.1.comb,"4,26",4.2564460760760765,mae_por_metodo.csv,produto = char; ensaios = 1; coluna HTS + CatBoost
+ganho.char.1,93,93.3103747699857,mae_por_metodo.csv,produto = char; ensaios = 1; (Media propria - Regra) / (Media propria - HTS + CatBoost)
+mae.char.2.media,"5,97",5.972250207612457,mae_por_metodo.csv,produto = char; ensaios = 2; coluna Media propria
+mae.char.2.neves,"4,27",4.273872254901961,mae_por_metodo.csv,produto = char; ensaios = 2; coluna Equacao de Neves
+mae.char.2.regra,"3,88",3.8795231430219146,mae_por_metodo.csv,produto = char; ensaios = 2; coluna Regra termica
+mae.char.2.cat,"4,02",4.017767491349481,mae_por_metodo.csv,produto = char; ensaios = 2; coluna CatBoost
+mae.char.2.misto,"4,01",4.0071385467128025,mae_por_metodo.csv,produto = char; ensaios = 2; coluna CatBoost de efeitos mistos
+mae.char.2.hts,"3,73",3.726056580161477,mae_por_metodo.csv,produto = char; ensaios = 2; coluna HTS
+mae.char.2.comb,"3,65",3.6513112053056513,mae_por_metodo.csv,produto = char; ensaios = 2; coluna HTS + CatBoost
+ganho.char.2,90,90.16725827393822,mae_por_metodo.csv,produto = char; ensaios = 2; (Media propria - Regra) / (Media propria - HTS + CatBoost)
+mae.char.3.media,"5,52",5.51787460734749,mae_por_metodo.csv,produto = char; ensaios = 3; coluna Media propria
+mae.char.3.neves,"4,02",4.019003296258847,mae_por_metodo.csv,produto = char; ensaios = 3; coluna Equacao de Neves
+mae.char.3.regra,"3,67",3.6696671183013145,mae_por_metodo.csv,produto = char; ensaios = 3; coluna Regra termica
+mae.char.3.cat,"3,77",3.768269052915403,mae_por_metodo.csv,produto = char; ensaios = 3; coluna CatBoost
+mae.char.3.misto,"3,78",3.781758105830806,mae_por_metodo.csv,produto = char; ensaios = 3; coluna CatBoost de efeitos mistos
+mae.char.3.hts,"3,47",3.470514573643411,mae_por_metodo.csv,produto = char; ensaios = 3; coluna HTS
+mae.char.3.comb,"3,43",3.431297964273677,mae_por_metodo.csv,produto = char; ensaios = 3; coluna HTS + CatBoost
+ganho.char.3,89,88.57606525890719,mae_por_metodo.csv,produto = char; ensaios = 3; (Media propria - Regra) / (Media propria - HTS + CatBoost)
+mae.char.5.media,"4,81",4.811772128971076,mae_por_metodo.csv,produto = char; ensaios = 5; coluna Media propria
+mae.char.5.neves,"3,73",3.729968961593172,mae_por_metodo.csv,produto = char; ensaios = 5; coluna Equacao de Neves
+mae.char.5.regra,"3,44",3.4389574585111427,mae_por_metodo.csv,produto = char; ensaios = 5; coluna Regra termica
+mae.char.5.cat,"3,53",3.5294352963489803,mae_por_metodo.csv,produto = char; ensaios = 5; coluna CatBoost
+mae.char.5.misto,"3,54",3.539312612612613,mae_por_metodo.csv,produto = char; ensaios = 5; coluna CatBoost de efeitos mistos
+mae.char.5.hts,"3,24",3.2366338833570416,mae_por_metodo.csv,produto = char; ensaios = 5; coluna HTS
+mae.char.5.comb,"3,24",3.242750943575154,mae_por_metodo.csv,produto = char; ensaios = 5; coluna HTS + CatBoost
+ganho.char.5,87,87.49497350563317,mae_por_metodo.csv,produto = char; ensaios = 5; (Media propria - Regra) / (Media propria - HTS + CatBoost)
+mae.oil.0.media,"10,08",10.07661169572108,mae_por_metodo.csv,produto = oil; ensaios = 0; coluna Media propria
+mae.oil.0.regra,"9,77",9.7694770681458,mae_por_metodo.csv,produto = oil; ensaios = 0; coluna Regra termica
+mae.oil.0.cat,"10,66",10.662052567353408,mae_por_metodo.csv,produto = oil; ensaios = 0; coluna CatBoost
+mae.oil.0.misto,"10,37",10.36990354992076,mae_por_metodo.csv,produto = oil; ensaios = 0; coluna CatBoost de efeitos mistos
+mae.oil.0.hts,"10,37",10.366391299524564,mae_por_metodo.csv,produto = oil; ensaios = 0; coluna HTS
+mae.oil.0.comb,"10,16",10.160592472266243,mae_por_metodo.csv,produto = oil; ensaios = 0; coluna HTS + CatBoost
+mae.oil.1.media,"5,23",5.233323566032033,mae_por_metodo.csv,produto = oil; ensaios = 1; coluna Media propria
+mae.oil.1.regra,"4,66",4.662601112118465,mae_por_metodo.csv,produto = oil; ensaios = 1; coluna Regra termica
+mae.oil.1.cat,"4,91",4.905288298579632,mae_por_metodo.csv,produto = oil; ensaios = 1; coluna CatBoost
+mae.oil.1.misto,"4,85",4.8529324750679965,mae_por_metodo.csv,produto = oil; ensaios = 1; coluna CatBoost de efeitos mistos
+mae.oil.1.hts,"4,75",4.753861396192203,mae_por_metodo.csv,produto = oil; ensaios = 1; coluna HTS
+mae.oil.1.comb,"4,60",4.604596397703233,mae_por_metodo.csv,produto = oil; ensaios = 1; coluna HTS + CatBoost
+ganho.oil.1,91,90.77426309262049,mae_por_metodo.csv,produto = oil; ensaios = 1; (Media propria - Regra) / (Media propria - HTS + CatBoost)
+mae.oil.2.media,"4,62",4.616180614754098,mae_por_metodo.csv,produto = oil; ensaios = 2; coluna Media propria
+mae.oil.2.regra,"4,11",4.106613401639344,mae_por_metodo.csv,produto = oil; ensaios = 2; coluna Regra termica
+mae.oil.2.cat,"4,26",4.261976571038251,mae_por_metodo.csv,produto = oil; ensaios = 2; coluna CatBoost
+mae.oil.2.misto,"4,24",4.239318483606557,mae_por_metodo.csv,produto = oil; ensaios = 2; coluna CatBoost de efeitos mistos
+mae.oil.2.hts,"4,00",3.99770881147541,mae_por_metodo.csv,produto = oil; ensaios = 2; coluna HTS
+mae.oil.2.comb,"3,94",3.943716222677596,mae_por_metodo.csv,produto = oil; ensaios = 2; coluna HTS + CatBoost
+ganho.oil.2,76,75.77608853626612,mae_por_metodo.csv,produto = oil; ensaios = 2; (Media propria - Regra) / (Media propria - HTS + CatBoost)
+mae.oil.3.media,"4,34",4.340569428794992,mae_por_metodo.csv,produto = oil; ensaios = 3; coluna Media propria
+mae.oil.3.regra,"3,87",3.865763082942097,mae_por_metodo.csv,produto = oil; ensaios = 3; coluna Regra termica
+mae.oil.3.cat,"4,04",4.038878317683881,mae_por_metodo.csv,produto = oil; ensaios = 3; coluna CatBoost
+mae.oil.3.misto,"4,02",4.021177503912363,mae_por_metodo.csv,produto = oil; ensaios = 3; coluna CatBoost de efeitos mistos
+mae.oil.3.hts,"3,70",3.701217425665102,mae_por_metodo.csv,produto = oil; ensaios = 3; coluna HTS
+mae.oil.3.comb,"3,69",3.689205704225352,mae_por_metodo.csv,produto = oil; ensaios = 3; coluna HTS + CatBoost
+ganho.oil.3,73,72.89419535400171,mae_por_metodo.csv,produto = oil; ensaios = 3; (Media propria - Regra) / (Media propria - HTS + CatBoost)
+mae.oil.5.media,"4,07",4.06891390625,mae_por_metodo.csv,produto = oil; ensaios = 5; coluna Media propria
+mae.oil.5.regra,"3,71",3.7050972604166663,mae_por_metodo.csv,produto = oil; ensaios = 5; coluna Regra termica
+mae.oil.5.cat,"3,88",3.87977096875,mae_por_metodo.csv,produto = oil; ensaios = 5; coluna CatBoost
+mae.oil.5.misto,"3,84",3.83521096875,mae_por_metodo.csv,produto = oil; ensaios = 5; coluna CatBoost de efeitos mistos
+mae.oil.5.hts,"3,49",3.49126809375,mae_por_metodo.csv,produto = oil; ensaios = 5; coluna HTS
+mae.oil.5.comb,"3,51",3.507016895833333,mae_por_metodo.csv,produto = oil; ensaios = 5; coluna HTS + CatBoost
+ganho.oil.5,65,64.74792338965291,mae_por_metodo.csv,produto = oil; ensaios = 5; (Media propria - Regra) / (Media propria - HTS + CatBoost)
+dif.char.1.media,"−3,72",-3.7173203161419006,comparacoes_pareadas.csv,produto = char; ensaios = 1; comparado_com = Media propria; diferenca
+ic.char.1.media,"−4,99 a −2,47",-4.99485256143244;-2.471333823069901,comparacoes_pareadas.csv,produto = char; ensaios = 1; comparado_com = Media propria; ic_inf e ic_sup
+dif.char.1.neves,"−0,59",-0.5935376100403641,comparacoes_pareadas.csv,produto = char; ensaios = 1; comparado_com = Equacao de Neves; diferenca
+ic.char.1.neves,"−0,92 a −0,30",-0.923563476080552;-0.303448151249406,comparacoes_pareadas.csv,produto = char; ensaios = 1; comparado_com = Equacao de Neves; ic_inf e ic_sup
+dif.char.1.cat,"−0,19",-0.1934011731754765,comparacoes_pareadas.csv,produto = char; ensaios = 1; comparado_com = CatBoost; diferenca
+ic.char.1.cat,"−0,56 a 0,14",-0.5575603323678944;0.1360484287219152,comparacoes_pareadas.csv,produto = char; ensaios = 1; comparado_com = CatBoost; ic_inf e ic_sup
+dif.char.1.misto,"−0,06",-0.0553982379615872,comparacoes_pareadas.csv,produto = char; ensaios = 1; comparado_com = CatBoost de efeitos mistos; diferenca
+ic.char.1.misto,"−0,47 a 0,37",-0.4713014011407322;0.3710477602983509,comparacoes_pareadas.csv,produto = char; ensaios = 1; comparado_com = CatBoost de efeitos mistos; ic_inf e ic_sup
+dif.char.1.hts,"0,00",-0.0042678844086267,comparacoes_pareadas.csv,produto = char; ensaios = 1; comparado_com = HTS; diferenca
+ic.char.1.hts,"−0,39 a 0,34",-0.3934897216411908;0.3408741652799991,comparacoes_pareadas.csv,produto = char; ensaios = 1; comparado_com = HTS; ic_inf e ic_sup
+dif.char.1.comb,"+0,32",0.3228673811474713,comparacoes_pareadas.csv,produto = char; ensaios = 1; comparado_com = HTS + CatBoost; diferenca
+ic.char.1.comb,"−0,01 a 0,66",-0.0136102905693147;0.6550786914028386,comparacoes_pareadas.csv,produto = char; ensaios = 1; comparado_com = HTS + CatBoost; ic_inf e ic_sup
+dif.char.2.media,"−2,97",-2.9723371737221065,comparacoes_pareadas.csv,produto = char; ensaios = 2; comparado_com = Media propria; diferenca
+ic.char.2.media,"−4,03 a −1,94",-4.026752675811378;-1.9385622647856608,comparacoes_pareadas.csv,produto = char; ensaios = 2; comparado_com = Media propria; ic_inf e ic_sup
+dif.char.2.neves,"−0,55",-0.5535391278961865,comparacoes_pareadas.csv,produto = char; ensaios = 2; comparado_com = Equacao de Neves; diferenca
+ic.char.2.neves,"−0,85 a −0,27",-0.8531773710815008;-0.2720695796975633,comparacoes_pareadas.csv,produto = char; ensaios = 2; comparado_com = Equacao de Neves; ic_inf e ic_sup
+dif.char.2.cat,"−0,12",-0.1200735803212147,comparacoes_pareadas.csv,produto = char; ensaios = 2; comparado_com = CatBoost; diferenca
+ic.char.2.cat,"−0,46 a 0,19",-0.4624051018898349;0.1931943050905057,comparacoes_pareadas.csv,produto = char; ensaios = 2; comparado_com = CatBoost; ic_inf e ic_sup
+dif.char.2.misto,"−0,08",-0.0780986942258893,comparacoes_pareadas.csv,produto = char; ensaios = 2; comparado_com = CatBoost de efeitos mistos; diferenca
+ic.char.2.misto,"−0,42 a 0,26",-0.4229400216047217;0.2565116269050746,comparacoes_pareadas.csv,produto = char; ensaios = 2; comparado_com = CatBoost de efeitos mistos; ic_inf e ic_sup
+dif.char.2.hts,"+0,34",0.3415490483387576,comparacoes_pareadas.csv,produto = char; ensaios = 2; comparado_com = HTS; diferenca
+ic.char.2.hts,"0,03 a 0,65",0.0335535251517565;0.6521989126429275,comparacoes_pareadas.csv,produto = char; ensaios = 2; comparado_com = HTS; ic_inf e ic_sup
+dif.char.2.comb,"+0,43",0.4343556102590852,comparacoes_pareadas.csv,produto = char; ensaios = 2; comparado_com = HTS + CatBoost; diferenca
+ic.char.2.comb,"0,16 a 0,71",0.160135895588661;0.7145555631383064,comparacoes_pareadas.csv,produto = char; ensaios = 2; comparado_com = HTS + CatBoost; ic_inf e ic_sup
+dif.char.3.media,"−2,91",-2.908436627201376,comparacoes_pareadas.csv,produto = char; ensaios = 3; comparado_com = Media propria; diferenca
+ic.char.3.media,"−3,98 a −1,86",-3.9779108057439054;-1.857945242844688,comparacoes_pareadas.csv,produto = char; ensaios = 3; comparado_com = Media propria; ic_inf e ic_sup
+dif.char.3.neves,"−0,53",-0.5286281212039521,comparacoes_pareadas.csv,produto = char; ensaios = 3; comparado_com = Equacao de Neves; diferenca
+ic.char.3.neves,"−0,84 a −0,22",-0.8449669210683914;-0.2226044091510531,comparacoes_pareadas.csv,produto = char; ensaios = 3; comparado_com = Equacao de Neves; ic_inf e ic_sup
+dif.char.3.cat,"−0,09",-0.0933135489799557,comparacoes_pareadas.csv,produto = char; ensaios = 3; comparado_com = CatBoost; diferenca
+ic.char.3.cat,"−0,42 a 0,23",-0.4204838813891711;0.2323711635334318,comparacoes_pareadas.csv,produto = char; ensaios = 3; comparado_com = CatBoost; ic_inf e ic_sup
+dif.char.3.misto,"−0,05",-0.0538531821044185,comparacoes_pareadas.csv,produto = char; ensaios = 3; comparado_com = CatBoost de efeitos mistos; diferenca
+ic.char.3.misto,"−0,39 a 0,29",-0.3917458713455551;0.2925090617066025,comparacoes_pareadas.csv,produto = char; ensaios = 3; comparado_com = CatBoost de efeitos mistos; ic_inf e ic_sup
+dif.char.3.hts,"+0,45",0.4509909841119445,comparacoes_pareadas.csv,produto = char; ensaios = 3; comparado_com = HTS; diferenca
+ic.char.3.hts,"0,14 a 0,77",0.135106552084289;0.7669554394492625,comparacoes_pareadas.csv,produto = char; ensaios = 3; comparado_com = HTS; ic_inf e ic_sup
+dif.char.3.comb,"+0,50",0.5020317443357882,comparacoes_pareadas.csv,produto = char; ensaios = 3; comparado_com = HTS + CatBoost; diferenca
+ic.char.3.comb,"0,24 a 0,78",0.2388156644396009;0.7830665182005474,comparacoes_pareadas.csv,produto = char; ensaios = 3; comparado_com = HTS + CatBoost; ic_inf e ic_sup
+dif.char.5.media,"−2,25",-2.249850810159277,comparacoes_pareadas.csv,produto = char; ensaios = 5; comparado_com = Media propria; diferenca
+ic.char.5.media,"−3,08 a −1,36",-3.080113572991788;-1.364309930982344,comparacoes_pareadas.csv,produto = char; ensaios = 5; comparado_com = Media propria; ic_inf e ic_sup
+dif.char.5.neves,"−0,38",-0.3803129495556678,comparacoes_pareadas.csv,produto = char; ensaios = 5; comparado_com = Equacao de Neves; diferenca
+ic.char.5.neves,"−0,64 a −0,12",-0.641044804084004;-0.1218323153213462,comparacoes_pareadas.csv,produto = char; ensaios = 5; comparado_com = Equacao de Neves; ic_inf e ic_sup
+dif.char.5.cat,"−0,02",-0.0154247265090158,comparacoes_pareadas.csv,produto = char; ensaios = 5; comparado_com = CatBoost; diferenca
+ic.char.5.cat,"−0,33 a 0,28",-0.3332538046328307;0.2790971671490011,comparacoes_pareadas.csv,produto = char; ensaios = 5; comparado_com = CatBoost; ic_inf e ic_sup
+dif.char.5.misto,"+0,04",0.0367694100600709,comparacoes_pareadas.csv,produto = char; ensaios = 5; comparado_com = CatBoost de efeitos mistos; diferenca
+ic.char.5.misto,"−0,25 a 0,32",-0.2529642577257279;0.3246496497512036,comparacoes_pareadas.csv,produto = char; ensaios = 5; comparado_com = CatBoost de efeitos mistos; ic_inf e ic_sup
+dif.char.5.hts,"+0,32",0.3160221497873627,comparacoes_pareadas.csv,produto = char; ensaios = 5; comparado_com = HTS; diferenca
+ic.char.5.hts,"−0,04 a 0,64",-0.0361239833958776;0.635533526068624,comparacoes_pareadas.csv,produto = char; ensaios = 5; comparado_com = HTS; ic_inf e ic_sup
+dif.char.5.comb,"+0,39",0.3944557364775649,comparacoes_pareadas.csv,produto = char; ensaios = 5; comparado_com = HTS + CatBoost; diferenca
+ic.char.5.comb,"0,14 a 0,67",0.1394812722921443;0.6686459492250042,comparacoes_pareadas.csv,produto = char; ensaios = 5; comparado_com = HTS + CatBoost; ic_inf e ic_sup
+dif.oil.1.media,"−0,70",-0.6966730118839752,comparacoes_pareadas.csv,produto = oil; ensaios = 1; comparado_com = Media propria; diferenca
+ic.oil.1.media,"−1,16 a −0,24",-1.1596987006715551;-0.2428548728421745,comparacoes_pareadas.csv,produto = oil; ensaios = 1; comparado_com = Media propria; ic_inf e ic_sup
+dif.oil.1.cat,"−0,24",-0.239822018743749,comparacoes_pareadas.csv,produto = oil; ensaios = 1; comparado_com = CatBoost; diferenca
+ic.oil.1.cat,"−0,52 a 0,04",-0.5210544703494444;0.0442712084387275,comparacoes_pareadas.csv,produto = oil; ensaios = 1; comparado_com = CatBoost; ic_inf e ic_sup
+dif.oil.1.misto,"−0,19",-0.1919511039705576,comparacoes_pareadas.csv,produto = oil; ensaios = 1; comparado_com = CatBoost de efeitos mistos; diferenca
+ic.oil.1.misto,"−0,47 a 0,09",-0.466887216705048;0.0935935613902408,comparacoes_pareadas.csv,produto = oil; ensaios = 1; comparado_com = CatBoost de efeitos mistos; ic_inf e ic_sup
+dif.oil.1.hts,"−0,10",-0.0953201864245079,comparacoes_pareadas.csv,produto = oil; ensaios = 1; comparado_com = HTS; diferenca
+ic.oil.1.hts,"−0,48 a 0,25",-0.476419022130719;0.2535121097519695,comparacoes_pareadas.csv,produto = oil; ensaios = 1; comparado_com = HTS; ic_inf e ic_sup
+dif.oil.1.comb,"+0,07",0.0671430577034811,comparacoes_pareadas.csv,produto = oil; ensaios = 1; comparado_com = HTS + CatBoost; diferenca
+ic.oil.1.comb,"−0,18 a 0,31",-0.1836676591794514;0.3129682813708235,comparacoes_pareadas.csv,produto = oil; ensaios = 1; comparado_com = HTS + CatBoost; ic_inf e ic_sup
+dif.oil.2.media,"−0,68",-0.681606104481081,comparacoes_pareadas.csv,produto = oil; ensaios = 2; comparado_com = Media propria; diferenca
+ic.oil.2.media,"−1,14 a −0,24",-1.1432945233470475;-0.2421275963800812,comparacoes_pareadas.csv,produto = oil; ensaios = 2; comparado_com = Media propria; ic_inf e ic_sup
+dif.oil.2.cat,"−0,16",-0.1630231260469067,comparacoes_pareadas.csv,produto = oil; ensaios = 2; comparado_com = CatBoost; diferenca
+ic.oil.2.cat,"−0,43 a 0,09",-0.4335903632936422;0.0872415927070129,comparacoes_pareadas.csv,produto = oil; ensaios = 2; comparado_com = CatBoost; ic_inf e ic_sup
+dif.oil.2.misto,"−0,19",-0.1893851845102334,comparacoes_pareadas.csv,produto = oil; ensaios = 2; comparado_com = CatBoost de efeitos mistos; diferenca
+ic.oil.2.misto,"−0,45 a 0,06",-0.4539782141468913;0.0573367138868074,comparacoes_pareadas.csv,produto = oil; ensaios = 2; comparado_com = CatBoost de efeitos mistos; ic_inf e ic_sup
+dif.oil.2.hts,"+0,18",0.1828400177439853,comparacoes_pareadas.csv,produto = oil; ensaios = 2; comparado_com = HTS; diferenca
+ic.oil.2.hts,"−0,10 a 0,43",-0.1012319041663877;0.4335782641467352,comparacoes_pareadas.csv,produto = oil; ensaios = 2; comparado_com = HTS; ic_inf e ic_sup
+dif.oil.2.comb,"+0,20",0.2039534919938039,comparacoes_pareadas.csv,produto = oil; ensaios = 2; comparado_com = HTS + CatBoost; diferenca
+ic.oil.2.comb,"−0,01 a 0,42",-0.0125022311585397;0.4169054607478267,comparacoes_pareadas.csv,produto = oil; ensaios = 2; comparado_com = HTS + CatBoost; ic_inf e ic_sup
+dif.oil.3.media,"−0,65",-0.6466595469220191,comparacoes_pareadas.csv,produto = oil; ensaios = 3; comparado_com = Media propria; diferenca
+ic.oil.3.media,"−1,02 a −0,27",-1.0221552211743572;-0.2667456173346383,comparacoes_pareadas.csv,produto = oil; ensaios = 3; comparado_com = Media propria; ic_inf e ic_sup
+dif.oil.3.cat,"−0,14",-0.1389424730774817,comparacoes_pareadas.csv,produto = oil; ensaios = 3; comparado_com = CatBoost; diferenca
+ic.oil.3.cat,"−0,37 a 0,07",-0.3696878929008353;0.0681123600436675,comparacoes_pareadas.csv,produto = oil; ensaios = 3; comparado_com = CatBoost; ic_inf e ic_sup
+dif.oil.3.misto,"−0,15",-0.1474650254291084,comparacoes_pareadas.csv,produto = oil; ensaios = 3; comparado_com = CatBoost de efeitos mistos; diferenca
+ic.oil.3.misto,"−0,36 a 0,06",-0.3638603666400916;0.0601099144671165,comparacoes_pareadas.csv,produto = oil; ensaios = 3; comparado_com = CatBoost de efeitos mistos; ic_inf e ic_sup
+dif.oil.3.hts,"+0,30",0.2999579730929197,comparacoes_pareadas.csv,produto = oil; ensaios = 3; comparado_com = HTS; diferenca
+ic.oil.3.hts,"0,00 a 0,57",0.0019764191210896;0.5740655427331655,comparacoes_pareadas.csv,produto = oil; ensaios = 3; comparado_com = HTS; ic_inf e ic_sup
+dif.oil.3.comb,"+0,27",0.2685068563124967,comparacoes_pareadas.csv,produto = oil; ensaios = 3; comparado_com = HTS + CatBoost; diferenca
+ic.oil.3.comb,"0,04 a 0,48",0.037614097762531;0.482332821086563,comparacoes_pareadas.csv,produto = oil; ensaios = 3; comparado_com = HTS + CatBoost; ic_inf e ic_sup
+dif.oil.5.media,"−0,52",-0.524392220535738,comparacoes_pareadas.csv,produto = oil; ensaios = 5; comparado_com = Media propria; diferenca
+ic.oil.5.media,"−0,85 a −0,21",-0.849592405038944;-0.2106635116993609,comparacoes_pareadas.csv,produto = oil; ensaios = 5; comparado_com = Media propria; ic_inf e ic_sup
+dif.oil.5.cat,"−0,05",-0.0469510163711522,comparacoes_pareadas.csv,produto = oil; ensaios = 5; comparado_com = CatBoost; diferenca
+ic.oil.5.cat,"−0,32 a 0,22",-0.3177133803392326;0.2157766699294914,comparacoes_pareadas.csv,produto = oil; ensaios = 5; comparado_com = CatBoost; ic_inf e ic_sup
+dif.oil.5.misto,"−0,07",-0.0651377483514154,comparacoes_pareadas.csv,produto = oil; ensaios = 5; comparado_com = CatBoost de efeitos mistos; diferenca
+ic.oil.5.misto,"−0,33 a 0,18",-0.3286965769345157;0.1818152198872381,comparacoes_pareadas.csv,produto = oil; ensaios = 5; comparado_com = CatBoost de efeitos mistos; ic_inf e ic_sup
+dif.oil.5.hts,"+0,46",0.4558439151272689,comparacoes_pareadas.csv,produto = oil; ensaios = 5; comparado_com = HTS; diferenca
+ic.oil.5.hts,"0,16 a 0,73",0.1585347315011351;0.73132170992358,comparacoes_pareadas.csv,produto = oil; ensaios = 5; comparado_com = HTS; ic_inf e ic_sup
+dif.oil.5.comb,"+0,35",0.3547213842262123,comparacoes_pareadas.csv,produto = oil; ensaios = 5; comparado_com = HTS + CatBoost; diferenca
+ic.oil.5.comb,"0,11 a 0,59",0.1090750804786677;0.5900296895219135,comparacoes_pareadas.csv,produto = oil; ensaios = 5; comparado_com = HTS + CatBoost; ic_inf e ic_sup
+q.char.0.50,"5,7",5.709500000000002,quantis_erro_regra.csv,produto = char; ensaios = 0; coluna 0.5
+q.char.0.80,"11,4",11.43102,quantis_erro_regra.csv,produto = char; ensaios = 0; coluna 0.8
+q.char.0.90,"15,6",15.568000000000003,quantis_erro_regra.csv,produto = char; ensaios = 0; coluna 0.9
+q.char.1.50,"2,5",2.530150000000001,quantis_erro_regra.csv,produto = char; ensaios = 1; coluna 0.5
+q.char.1.80,"6,6",6.575060000000003,quantis_erro_regra.csv,produto = char; ensaios = 1; coluna 0.8
+q.char.1.90,"10,7",10.732280000000005,quantis_erro_regra.csv,produto = char; ensaios = 1; coluna 0.9
+q.char.2.50,"2,3",2.2957,quantis_erro_regra.csv,produto = char; ensaios = 2; coluna 0.5
+q.char.2.80,"5,9",5.874060000000002,quantis_erro_regra.csv,produto = char; ensaios = 2; coluna 0.8
+q.char.2.90,"9,5",9.46258,quantis_erro_regra.csv,produto = char; ensaios = 2; coluna 0.9
+q.char.3.50,"2,2",2.2040000000000006,quantis_erro_regra.csv,produto = char; ensaios = 3; coluna 0.5
+q.char.3.80,"5,6",5.582920000000004,quantis_erro_regra.csv,produto = char; ensaios = 3; coluna 0.8
+q.char.3.90,"8,8",8.846220000000002,quantis_erro_regra.csv,produto = char; ensaios = 3; coluna 0.9
+q.char.5.50,"2,1",2.0869,quantis_erro_regra.csv,produto = char; ensaios = 5; coluna 0.5
+q.char.5.80,"5,1",5.109740000000001,quantis_erro_regra.csv,produto = char; ensaios = 5; coluna 0.8
+q.char.5.90,"8,3",8.251420000000005,quantis_erro_regra.csv,produto = char; ensaios = 5; coluna 0.9
+q.oil.0.50,"8,3",8.272350000000001,quantis_erro_regra.csv,produto = oil; ensaios = 0; coluna 0.5
+q.oil.0.80,"15,9",15.933619999999998,quantis_erro_regra.csv,produto = oil; ensaios = 0; coluna 0.8
+q.oil.0.90,"20,0",19.963610000000028,quantis_erro_regra.csv,produto = oil; ensaios = 0; coluna 0.9
+q.oil.1.50,"3,0",2.989999999999995,quantis_erro_regra.csv,produto = oil; ensaios = 1; coluna 0.5
+q.oil.1.80,"7,0",7.029999999999998,quantis_erro_regra.csv,produto = oil; ensaios = 1; coluna 0.8
+q.oil.1.90,"11,0",10.954960000000002,quantis_erro_regra.csv,produto = oil; ensaios = 1; coluna 0.9
+q.oil.2.50,"2,8",2.7843500000000017,quantis_erro_regra.csv,produto = oil; ensaios = 2; coluna 0.5
+q.oil.2.80,"6,4",6.419360000000001,quantis_erro_regra.csv,produto = oil; ensaios = 2; coluna 0.8
+q.oil.2.90,"9,3",9.26977,quantis_erro_regra.csv,produto = oil; ensaios = 2; coluna 0.9
+q.oil.3.50,"2,6",2.648450000000004,quantis_erro_regra.csv,produto = oil; ensaios = 3; coluna 0.5
+q.oil.3.80,"6,0",6.031960000000007,quantis_erro_regra.csv,produto = oil; ensaios = 3; coluna 0.8
+q.oil.3.90,"8,9",8.94596,quantis_erro_regra.csv,produto = oil; ensaios = 3; coluna 0.9
+q.oil.5.50,"2,6",2.56105,quantis_erro_regra.csv,produto = oil; ensaios = 5; coluna 0.5
+q.oil.5.80,"5,9",5.89132,quantis_erro_regra.csv,produto = oil; ensaios = 5; coluna 0.8
+q.oil.5.90,"8,4",8.433390000000003,quantis_erro_regra.csv,produto = oil; ensaios = 5; coluna 0.9
+reg.char.b1,"−2,826",-2.8264393833489816,regra_final.csv,produto = char; coluna b1
+reg.char.b2,"3,617",3.616977784583834,regra_final.csv,produto = char; coluna b2
+reg.char.b3,"−3,320",-3.320480137021505,regra_final.csv,produto = char; coluna b3
+curva.char.300,"20,1",20.1207899050333,regra_final.csv,produto = char; modulo de f(300) pela Equacao 1
+curva.char.400,"6,4",6.443417167932815,regra_final.csv,produto = char; modulo de f(400) pela Equacao 1
+curva.char.600,"2,5",2.529941735786653,regra_final.csv,produto = char; modulo de f(600) pela Equacao 1
+curva.char.700,"4,5",4.4668881764486486,regra_final.csv,produto = char; modulo de f(700) pela Equacao 1
+curva.char.800,"5,8",5.810839321985988,regra_final.csv,produto = char; modulo de f(800) pela Equacao 1
+reg.oil.b1,"0,076",0.0759867528316724,regra_final.csv,produto = oil; coluna b1
+reg.oil.b2,"−2,948",-2.948428588847681,regra_final.csv,produto = oil; coluna b2
+reg.oil.b3,"2,446",2.4464644403025484,regra_final.csv,produto = oil; coluna b3
+curva.oil.300,"11,9",11.945687861054068,regra_final.csv,produto = oil; modulo de f(300) pela Equacao 1
+curva.oil.400,"3,0",3.0244153416793536,regra_final.csv,produto = oil; modulo de f(400) pela Equacao 1
+curva.oil.600,"0,4",0.42597739571346027,regra_final.csv,produto = oil; modulo de f(600) pela Equacao 1
+curva.oil.700,"1,9",1.8558830885171869,regra_final.csv,produto = oil; modulo de f(700) pela Equacao 1
+curva.oil.800,"4,3",4.289717078411176,regra_final.csv,produto = oil; modulo de f(800) pela Equacao 1
+var.char.entre_campanhas,62,61.78643770344885,variancia.csv,produto = char; coluna entre_campanhas
+var.char.temperatura,23,22.90399696005937,variancia.csv,produto = char; coluna temperatura
+var.char.residuo,15,15.30956533649178,variancia.csv,produto = char; coluna residuo
+var.char.dentro,60,59.936827617158585,variancia.csv,produto = char; temperatura / (temperatura + residuo)
+var.char.dp,"4,9",4.916637274115437,variancia.csv,produto = char; coluna dp_residual
+var.oil.entre_campanhas,82,82.23120431288723,variancia.csv,produto = oil; coluna entre_campanhas
+var.oil.temperatura,4,4.20509854380533,variancia.csv,produto = oil; coluna temperatura
+var.oil.residuo,14,13.56369714330743,variancia.csv,produto = oil; coluna residuo
+var.oil.dentro,24,23.665636196465346,variancia.csv,produto = oil; temperatura / (temperatura + residuo)
+var.oil.dp,"4,9",4.92563451661775,variancia.csv,produto = oil; coluna dp_residual
+distancia.char.0,"2,88",2.8848491887188845,resumo_primeiro_ensaio.csv,produto = char; analise = distancia; nivel = 0; valor
+distancia.char.0.ic,"2,27 a 3,64",2.2746556674670453;3.636080461674339,resumo_primeiro_ensaio.csv,produto = char; analise = distancia; nivel = 0; ic_inf e ic_sup
+distancia.char.1-50,"3,17",3.16901709329508,resumo_primeiro_ensaio.csv,produto = char; analise = distancia; nivel = 1-50; valor
+distancia.char.1-50.ic,"2,58 a 3,79",2.581484920023311;3.793416968674652,resumo_primeiro_ensaio.csv,produto = char; analise = distancia; nivel = 1-50; ic_inf e ic_sup
+distancia.char.101-200,"5,18",5.175425741752225,resumo_primeiro_ensaio.csv,produto = char; analise = distancia; nivel = 101-200; valor
+distancia.char.101-200.ic,"4,38 a 6,04",4.383430666059664;6.040170137058732,resumo_primeiro_ensaio.csv,produto = char; analise = distancia; nivel = 101-200; ic_inf e ic_sup
+distancia.char.201-300,"7,04",7.041813770306941,resumo_primeiro_ensaio.csv,produto = char; analise = distancia; nivel = 201-300; valor
+distancia.char.201-300.ic,"5,84 a 8,29",5.835685271992869;8.29302314712077,resumo_primeiro_ensaio.csv,produto = char; analise = distancia; nivel = 201-300; ic_inf e ic_sup
+distancia.char.51-100,"3,82",3.816086364514869,resumo_primeiro_ensaio.csv,produto = char; analise = distancia; nivel = 51-100; valor
+distancia.char.51-100.ic,"3,28 a 4,39",3.2791175191828543;4.392516847301465,resumo_primeiro_ensaio.csv,produto = char; analise = distancia; nivel = 51-100; ic_inf e ic_sup
+distancia.char.>300,"7,09",7.088830482302322,resumo_primeiro_ensaio.csv,produto = char; analise = distancia; nivel = >300; valor
+distancia.char.>300.ic,"5,15 a 9,07",5.150526466151933;9.074440223134731,resumo_primeiro_ensaio.csv,produto = char; analise = distancia; nivel = >300; ic_inf e ic_sup
+distancia.oil.0,"4,07",4.067368640800363,resumo_primeiro_ensaio.csv,produto = oil; analise = distancia; nivel = 0; valor
+distancia.oil.0.ic,"3,12 a 5,32",3.119190179398533;5.31848598352991,resumo_primeiro_ensaio.csv,produto = oil; analise = distancia; nivel = 0; ic_inf e ic_sup
+distancia.oil.1-50,"3,86",3.8554960886406224,resumo_primeiro_ensaio.csv,produto = oil; analise = distancia; nivel = 1-50; valor
+distancia.oil.1-50.ic,"3,32 a 4,44",3.3164773623064807;4.443033515069069,resumo_primeiro_ensaio.csv,produto = oil; analise = distancia; nivel = 1-50; ic_inf e ic_sup
+distancia.oil.101-200,"5,60",5.604622099866629,resumo_primeiro_ensaio.csv,produto = oil; analise = distancia; nivel = 101-200; valor
+distancia.oil.101-200.ic,"4,72 a 6,53",4.720345914089747;6.527814345759404,resumo_primeiro_ensaio.csv,produto = oil; analise = distancia; nivel = 101-200; ic_inf e ic_sup
+distancia.oil.201-300,"5,33",5.331925814746548,resumo_primeiro_ensaio.csv,produto = oil; analise = distancia; nivel = 201-300; valor
+distancia.oil.201-300.ic,"4,04 a 6,62",4.038789689232401;6.618446220315827,resumo_primeiro_ensaio.csv,produto = oil; analise = distancia; nivel = 201-300; ic_inf e ic_sup
+distancia.oil.51-100,"4,46",4.463540779011983,resumo_primeiro_ensaio.csv,produto = oil; analise = distancia; nivel = 51-100; valor
+distancia.oil.51-100.ic,"3,87 a 5,09",3.872134347364493;5.087203590763371,resumo_primeiro_ensaio.csv,produto = oil; analise = distancia; nivel = 51-100; ic_inf e ic_sup
+distancia.oil.>300,"6,34",6.344246825962255,resumo_primeiro_ensaio.csv,produto = oil; analise = distancia; nivel = >300; valor
+distancia.oil.>300.ic,"5,08 a 7,76",5.081567357097448;7.763444963362539,resumo_primeiro_ensaio.csv,produto = oil; analise = distancia; nivel = >300; ic_inf e ic_sup
+media.char.sorteado,"4,38",4.380982713990328,resumo_primeiro_ensaio.csv,produto = char; analise = media; nivel = sorteado; valor
+media.char.perto_500,"3,80",3.797327096459292,resumo_primeiro_ensaio.csv,produto = char; analise = media; nivel = perto_500; valor
+menos.char.perto_500,"−0,58",-0.5836556175310369,resumo_primeiro_ensaio.csv,produto = char; analise = menos sorteado; nivel = perto_500; valor
+menos.char.perto_500.ic,"−0,83 a −0,33",-0.8328158870751198;-0.3261203408197056,resumo_primeiro_ensaio.csv,produto = char; analise = menos sorteado; nivel = perto_500; ic_inf e ic_sup
+media.char.maior_T,"4,00",4.00255804675168,resumo_primeiro_ensaio.csv,produto = char; analise = media; nivel = maior_T; valor
+menos.char.maior_T,"−0,38",-0.3784246672386476,resumo_primeiro_ensaio.csv,produto = char; analise = menos sorteado; nivel = maior_T; valor
+menos.char.maior_T.ic,"−0,62 a −0,12",-0.6183314321541272;-0.1237280428198622,resumo_primeiro_ensaio.csv,produto = char; analise = menos sorteado; nivel = maior_T; ic_inf e ic_sup
+media.char.menor_T,"7,18",7.184062374972684,resumo_primeiro_ensaio.csv,produto = char; analise = media; nivel = menor_T; valor
+menos.char.menor_T,"+2,80",2.8030796609823567,resumo_primeiro_ensaio.csv,produto = char; analise = menos sorteado; nivel = menor_T; valor
+menos.char.menor_T.ic,"2,02 a 3,65",2.0184405163758266;3.652856024430364,resumo_primeiro_ensaio.csv,produto = char; analise = menos sorteado; nivel = menor_T; ic_inf e ic_sup
+media.oil.sorteado,"4,70",4.695126040583507,resumo_primeiro_ensaio.csv,produto = oil; analise = media; nivel = sorteado; valor
+media.oil.perto_500,"4,41",4.409529994469132,resumo_primeiro_ensaio.csv,produto = oil; analise = media; nivel = perto_500; valor
+menos.oil.perto_500,"−0,29",-0.2855960461143733,resumo_primeiro_ensaio.csv,produto = oil; analise = menos sorteado; nivel = perto_500; valor
+menos.oil.perto_500.ic,"−0,57 a 0,04",-0.5720202646573226;0.0357011632736042,resumo_primeiro_ensaio.csv,produto = oil; analise = menos sorteado; nivel = perto_500; ic_inf e ic_sup
+media.oil.maior_T,"4,66",4.656606580158723,resumo_primeiro_ensaio.csv,produto = oil; analise = media; nivel = maior_T; valor
+menos.oil.maior_T,"−0,04",-0.0385194604247823,resumo_primeiro_ensaio.csv,produto = oil; analise = menos sorteado; nivel = maior_T; valor
+menos.oil.maior_T.ic,"−0,40 a 0,32",-0.4042365022294228;0.3179351008040097,resumo_primeiro_ensaio.csv,produto = oil; analise = menos sorteado; nivel = maior_T; ic_inf e ic_sup
+media.oil.menor_T,"6,29",6.2861739820979965,resumo_primeiro_ensaio.csv,produto = oil; analise = media; nivel = menor_T; valor
+menos.oil.menor_T,"+1,59",1.5910479415144911,resumo_primeiro_ensaio.csv,produto = oil; analise = menos sorteado; nivel = menor_T; valor
+menos.oil.menor_T.ic,"0,96 a 2,28",0.9635134870342928;2.278771925153949,resumo_primeiro_ensaio.csv,produto = oil; analise = menos sorteado; nivel = menor_T; ic_inf e ic_sup
+seg.1.regra,"3,89",3.889500975407975,segunda_base_comparacoes.csv,ensaios = 1; mae_regra
+seg.1.media,"4,03",4.033295603076923,segunda_base_comparacoes.csv,ensaios = 1; comparado_com = Media propria; mae_comparado
+seg.1.media.dif,"−0,14",-0.143794627668948,segunda_base_comparacoes.csv,ensaios = 1; comparado_com = Media propria; diferenca
+seg.1.media.ic,"−0,66 a 0,37",-0.6615597204328036;0.366005660417549,segunda_base_comparacoes.csv,ensaios = 1; comparado_com = Media propria; ic_inf e ic_sup
+seg.1.cat,"3,95",3.948702010433613,segunda_base_comparacoes.csv,ensaios = 1; comparado_com = CatBoost; mae_comparado
+seg.1.cat.dif,"−0,06",-0.0592010350256383,segunda_base_comparacoes.csv,ensaios = 1; comparado_com = CatBoost; diferenca
+seg.1.cat.ic,"−0,43 a 0,30",-0.4295746088190181;0.3019680671757857,segunda_base_comparacoes.csv,ensaios = 1; comparado_com = CatBoost; ic_inf e ic_sup
+seg.1.floresta,"3,86",3.8621378913712503,segunda_base_comparacoes.csv,ensaios = 1; comparado_com = Floresta aleatoria; mae_comparado
+seg.1.floresta.dif,"+0,03",0.0273630840367248,segunda_base_comparacoes.csv,ensaios = 1; comparado_com = Floresta aleatoria; diferenca
+seg.1.floresta.ic,"−0,34 a 0,37",-0.3388704635853074;0.3707746515382151,segunda_base_comparacoes.csv,ensaios = 1; comparado_com = Floresta aleatoria; ic_inf e ic_sup
+seg.2.regra,"3,34",3.341815226121459,segunda_base_comparacoes.csv,ensaios = 2; mae_regra
+seg.2.media,"3,47",3.472340783418804,segunda_base_comparacoes.csv,ensaios = 2; comparado_com = Media propria; mae_comparado
+seg.2.media.dif,"−0,13",-0.1305255572973451,segunda_base_comparacoes.csv,ensaios = 2; comparado_com = Media propria; diferenca
+seg.2.media.ic,"−0,60 a 0,33",-0.6029716002311983;0.3327199117574684,segunda_base_comparacoes.csv,ensaios = 2; comparado_com = Media propria; ic_inf e ic_sup
+seg.2.cat,"3,44",3.4437142145702357,segunda_base_comparacoes.csv,ensaios = 2; comparado_com = CatBoost; mae_comparado
+seg.2.cat.dif,"−0,10",-0.1018989884487764,segunda_base_comparacoes.csv,ensaios = 2; comparado_com = CatBoost; diferenca
+seg.2.cat.ic,"−0,42 a 0,22",-0.4221470953502272;0.2183017168615531,segunda_base_comparacoes.csv,ensaios = 2; comparado_com = CatBoost; ic_inf e ic_sup
+seg.2.floresta,"3,34",3.343845975757655,segunda_base_comparacoes.csv,ensaios = 2; comparado_com = Floresta aleatoria; mae_comparado
+seg.2.floresta.dif,"0,00",-0.0020307496361969,segunda_base_comparacoes.csv,ensaios = 2; comparado_com = Floresta aleatoria; diferenca
+seg.2.floresta.ic,"−0,31 a 0,28",-0.3066365505330201;0.2849083155776502,segunda_base_comparacoes.csv,ensaios = 2; comparado_com = Floresta aleatoria; ic_inf e ic_sup
+seg.3.regra,"3,19",3.188649396228127,segunda_base_comparacoes.csv,ensaios = 3; mae_regra
+seg.3.media,"3,31",3.3078321950997145,segunda_base_comparacoes.csv,ensaios = 3; comparado_com = Media propria; mae_comparado
+seg.3.media.dif,"−0,12",-0.1191827988715881,segunda_base_comparacoes.csv,ensaios = 3; comparado_com = Media propria; diferenca
+seg.3.media.ic,"−0,57 a 0,32",-0.5692198222205546;0.3229424936286448,segunda_base_comparacoes.csv,ensaios = 3; comparado_com = Media propria; ic_inf e ic_sup
+seg.3.cat,"3,29",3.294141976597866,segunda_base_comparacoes.csv,ensaios = 3; comparado_com = CatBoost; mae_comparado
+seg.3.cat.dif,"−0,11",-0.1054925803697392,segunda_base_comparacoes.csv,ensaios = 3; comparado_com = CatBoost; diferenca
+seg.3.cat.ic,"−0,42 a 0,21",-0.421609626829876;0.2114375222472083,segunda_base_comparacoes.csv,ensaios = 3; comparado_com = CatBoost; ic_inf e ic_sup
+seg.3.floresta,"3,19",3.1930371792460246,segunda_base_comparacoes.csv,ensaios = 3; comparado_com = Floresta aleatoria; mae_comparado
+seg.3.floresta.dif,"0,00",-0.0043877830178978,segunda_base_comparacoes.csv,ensaios = 3; comparado_com = Floresta aleatoria; diferenca
+seg.3.floresta.ic,"−0,31 a 0,28",-0.3067005080915249;0.2768747328941583,segunda_base_comparacoes.csv,ensaios = 3; comparado_com = Floresta aleatoria; ic_inf e ic_sup
+seg.campanhas,13,13,segunda_base_comparacoes.csv,coluna campanhas
+seg.estudos,83,83,fontes_segunda_base.csv,estudos distintos
+seg.comuns,40,40,fontes_segunda_base.csv,estudo_na_base_principal = 1
+seg.externos,43,43,fontes_segunda_base.csv,estudo_na_base_principal = 0
+part.char.aleat.r2,"0,90",0.8952264656640498,efeito_da_particao.csv,produto = char; particao = aleatoria; R2 medio
+part.char.aleat.mae,"2,29",2.2863358997676806,efeito_da_particao.csv,produto = char; particao = aleatoria; MAE medio
+part.char.grupo.r2,"0,52",0.5208288067526483,efeito_da_particao.csv,produto = char; particao = por estudo e amostra; R2 medio
+part.char.grupo.mae,"5,92",5.924278586703304,efeito_da_particao.csv,produto = char; particao = por estudo e amostra; MAE medio
+part.oil.aleat.r2,"0,88",0.8818921293551478,efeito_da_particao.csv,produto = oil; particao = aleatoria; R2 medio
+part.oil.aleat.mae,"2,62",2.6195528394309826,efeito_da_particao.csv,produto = oil; particao = aleatoria; MAE medio
+part.oil.grupo.r2,"−0,08",-0.0825191096710916,efeito_da_particao.csv,produto = oil; particao = por estudo e amostra; R2 medio
+part.oil.grupo.mae,"10,66",10.662052965866648,efeito_da_particao.csv,produto = oil; particao = por estudo e amostra; MAE medio
+sem.char.1.regra,"4,25",4.248406511394941,mae_sem_correcao.csv,produto = char; ensaios = 1; coluna Regra termica
+com.char.1.regra,"4,43",4.427129087420755,mae_por_semente.csv,sementes 1 a 3; produto = char; ensaios = 1; coluna Regra termica
+sem.char.1.cat,"4,27",4.267549895650722,mae_sem_correcao.csv,produto = char; ensaios = 1; coluna CatBoost
+com.char.1.cat,"4,58",4.575822872872873,mae_por_semente.csv,sementes 1 a 3; produto = char; ensaios = 1; coluna CatBoost
+sem.char.1.comb,"4,09",4.0887608815427,mae_sem_correcao.csv,produto = char; ensaios = 1; coluna HTS + CatBoost
+com.char.1.comb,"4,20",4.204435652318986,mae_por_semente.csv,sementes 1 a 3; produto = char; ensaios = 1; coluna HTS + CatBoost
+sem.char.3.regra,"3,66",3.6567207065527065,mae_sem_correcao.csv,produto = char; ensaios = 3; coluna Regra termica
+com.char.3.regra,"3,66",3.6562487473317606,mae_por_semente.csv,sementes 1 a 3; produto = char; ensaios = 3; coluna Regra termica
+sem.char.3.cat,"3,68",3.677370860398861,mae_sem_correcao.csv,produto = char; ensaios = 3; coluna CatBoost
+com.char.3.cat,"3,73",3.7270798337265476,mae_por_semente.csv,sementes 1 a 3; produto = char; ensaios = 3; coluna CatBoost
+sem.char.3.comb,"3,40",3.397168455840456,mae_sem_correcao.csv,produto = char; ensaios = 3; coluna HTS + CatBoost
+com.char.3.comb,"3,39",3.3944334906190314,mae_por_semente.csv,sementes 1 a 3; produto = char; ensaios = 3; coluna HTS + CatBoost
+sem.oil.1.regra,"4,61",4.607031080300404,mae_sem_correcao.csv,produto = oil; ensaios = 1; coluna Regra termica
+com.oil.1.regra,"4,74",4.735707474564319,mae_por_semente.csv,sementes 1 a 3; produto = oil; ensaios = 1; coluna Regra termica
+sem.oil.1.cat,"4,78",4.7763587714230695,mae_sem_correcao.csv,produto = oil; ensaios = 1; coluna CatBoost
+com.oil.1.cat,"5,01",5.012323159061146,mae_por_semente.csv,sementes 1 a 3; produto = oil; ensaios = 1; coluna CatBoost
+sem.oil.1.comb,"4,60",4.599743000192567,mae_sem_correcao.csv,produto = oil; ensaios = 1; coluna HTS + CatBoost
+com.oil.1.comb,"4,64",4.6434699002719855,mae_por_semente.csv,sementes 1 a 3; produto = oil; ensaios = 1; coluna HTS + CatBoost
+sem.oil.3.regra,"3,81",3.81352626832018,mae_sem_correcao.csv,produto = oil; ensaios = 3; coluna Regra termica
+com.oil.3.regra,"3,84",3.840118740219092,mae_por_semente.csv,sementes 1 a 3; produto = oil; ensaios = 3; coluna Regra termica
+sem.oil.3.cat,"4,01",4.009409445070776,mae_sem_correcao.csv,produto = oil; ensaios = 3; coluna CatBoost
+com.oil.3.cat,"4,02",4.01807788210746,mae_por_semente.csv,sementes 1 a 3; produto = oil; ensaios = 3; coluna CatBoost
+sem.oil.3.comb,"3,69",3.688336114242766,mae_sem_correcao.csv,produto = oil; ensaios = 3; coluna HTS + CatBoost
+com.oil.3.comb,"3,65",3.6453622196139803,mae_por_semente.csv,sementes 1 a 3; produto = oil; ensaios = 3; coluna HTS + CatBoost

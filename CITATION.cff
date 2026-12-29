@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Ao usar este material, cite este repositório e a base original de Abaei (10.5281/zenodo.13645157)."
+title: "Previsão dos rendimentos da pirólise de biomassa com ensaio próprio e regra térmica"
+type: software
+version: 0.1.0
+date-released: 2026-12-29
+authors:
+  - family-names: Goularte
+    given-names: "Matheus de Paula"
+    affiliation: "Universidade Federal de Pelotas"

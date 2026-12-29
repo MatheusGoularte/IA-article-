@@ -1,0 +1,577 @@
+linha_original,regra,acao,campo,valor_original,valor_final,motivo
+1297,R1,texto convertido em numero,O,'48.9\n0',48.9,celula numerica gravada como texto
+1298,R1,texto convertido em numero,O,'48.9\n0',48.9,celula numerica gravada como texto
+1299,R1,texto convertido em numero,O,'48.9\n0',48.9,celula numerica gravada como texto
+1300,R1,texto convertido em numero,O,'48.9\n0',48.9,celula numerica gravada como texto
+1301,R1,texto convertido em numero,O,'48.9\n0',48.9,celula numerica gravada como texto
+1302,R1,texto convertido em numero,O,'48.9\n0',48.9,celula numerica gravada como texto
+1303,R1,texto convertido em numero,O,'48.2\n3',48.23,celula numerica gravada como texto
+1304,R1,texto convertido em numero,O,'48.2\n3',48.23,celula numerica gravada como texto
+1305,R1,texto convertido em numero,O,'48.2\n3',48.23,celula numerica gravada como texto
+1306,R1,texto convertido em numero,O,'48.2\n3',48.23,celula numerica gravada como texto
+1307,R1,texto convertido em numero,O,'48.2\n3',48.23,celula numerica gravada como texto
+1308,R1,texto convertido em numero,O,'48.2\n3',48.23,celula numerica gravada como texto
+1309,R1,texto convertido em numero,O,'48.2\n3',48.23,celula numerica gravada como texto
+1310,R1,texto convertido em numero,O,'48.2\n3',48.23,celula numerica gravada como texto
+1311,R1,texto convertido em numero,O,'48.2\n3',48.23,celula numerica gravada como texto
+1312,R1,texto convertido em numero,O,'48.2\n3',48.23,celula numerica gravada como texto
+1313,R1,texto convertido em numero,O,'48.2\n3',48.23,celula numerica gravada como texto
+1314,R1,texto convertido em numero,O,'48.2\n3',48.23,celula numerica gravada como texto
+1315,R1,texto convertido em numero,O,'48.2\n3',48.23,celula numerica gravada como texto
+1316,R1,texto convertido em numero,O,'47.8\n4',47.84,celula numerica gravada como texto
+1317,R1,texto convertido em numero,O,'47.8\n4',47.84,celula numerica gravada como texto
+1318,R1,texto convertido em numero,O,'47.8\n5',47.85,celula numerica gravada como texto
+1319,R1,texto convertido em numero,O,'47.8\n6',47.86,celula numerica gravada como texto
+1320,R1,texto convertido em numero,O,'47.8\n7',47.87,celula numerica gravada como texto
+1321,R1,texto convertido em numero,O,'47.8\n4',47.84,celula numerica gravada como texto
+1322,R1,texto convertido em numero,O,'47.8\n4',47.84,celula numerica gravada como texto
+1323,R1,texto convertido em numero,O,'47.8\n4',47.84,celula numerica gravada como texto
+1324,R1,texto convertido em numero,O,'47.8\n4',47.84,celula numerica gravada como texto
+1325,R1,texto convertido em numero,O,'47.8\n4',47.84,celula numerica gravada como texto
+1326,R1,texto convertido em numero,O,'46.4\n2',46.42,celula numerica gravada como texto
+1327,R1,texto convertido em numero,O,'46.4\n2',46.42,celula numerica gravada como texto
+1328,R1,texto convertido em numero,O,'46.4\n2',46.42,celula numerica gravada como texto
+1329,R1,texto convertido em numero,O,'46.4\n2',46.42,celula numerica gravada como texto
+1330,R1,texto convertido em numero,O,'46.4\n3',46.43,celula numerica gravada como texto
+1331,R1,texto convertido em numero,O,'46.4\n4',46.44,celula numerica gravada como texto
+1332,R1,texto convertido em numero,O,'46.4\n5',46.45,celula numerica gravada como texto
+1333,R1,texto convertido em numero,O,'46.4\n2',46.42,celula numerica gravada como texto
+1334,R1,texto convertido em numero,O,'46.4\n2',46.42,celula numerica gravada como texto
+1335,R1,texto convertido em numero,O,'46.4\n2',46.42,celula numerica gravada como texto
+1336,R1,texto convertido em numero,O,'46.4\n2',46.42,celula numerica gravada como texto
+1337,R1,texto convertido em numero,O,'46.4\n2',46.42,celula numerica gravada como texto
+1338,R1,texto convertido em numero,O,'46.4\n2',46.42,celula numerica gravada como texto
+1339,R1,texto convertido em numero,O,'46.4\n2',46.42,celula numerica gravada como texto
+1340,R1,texto convertido em numero,O,'42.1\n0',42.1,celula numerica gravada como texto
+1341,R1,texto convertido em numero,O,'38.1\n3',38.13,celula numerica gravada como texto
+1342,R1,texto convertido em numero,O,'38.1\n3',38.13,celula numerica gravada como texto
+1343,R1,texto convertido em numero,O,'38.1\n3',38.13,celula numerica gravada como texto
+1344,R1,texto convertido em numero,O,'38.1\n3',38.13,celula numerica gravada como texto
+1345,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1346,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1347,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1348,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1349,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1350,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1351,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1352,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1353,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1354,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1355,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1356,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1357,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1358,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1359,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1360,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1361,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1362,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1363,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1364,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1365,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1366,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1367,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1368,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1369,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1370,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1371,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1372,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1373,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1374,R1,texto convertido em numero,O,'24.9\n0',24.9,celula numerica gravada como texto
+1375,R1,texto convertido em numero,O,'44.7\n0',44.7,celula numerica gravada como texto
+1376,R1,texto convertido em numero,O,'44.7\n0',44.7,celula numerica gravada como texto
+1377,R1,texto convertido em numero,O,'44.7\n0',44.7,celula numerica gravada como texto
+1378,R1,texto convertido em numero,O,'44.7\n0',44.7,celula numerica gravada como texto
+1379,R1,texto convertido em numero,O,'44.7\n0',44.7,celula numerica gravada como texto
+1380,R1,texto convertido em numero,O,'44.7\n0',44.7,celula numerica gravada como texto
+1381,R1,texto convertido em numero,O,'44.7\n0',44.7,celula numerica gravada como texto
+1382,R1,texto convertido em numero,O,'44.7\n0',44.7,celula numerica gravada como texto
+1383,R1,texto convertido em numero,O,'44.7\n0',44.7,celula numerica gravada como texto
+1384,R1,texto convertido em numero,O,'44.7\n0',44.7,celula numerica gravada como texto
+1385,R1,texto convertido em numero,O,'44.7\n0',44.7,celula numerica gravada como texto
+1386,R1,texto convertido em numero,O,'44.7\n0',44.7,celula numerica gravada como texto
+1387,R1,texto convertido em numero,O,'42.0\n4',42.04,celula numerica gravada como texto
+1388,R1,texto convertido em numero,O,'42.0\n4',42.04,celula numerica gravada como texto
+1389,R1,texto convertido em numero,O,'42.0\n4',42.04,celula numerica gravada como texto
+1390,R1,texto convertido em numero,O,'51.2\n4',51.24,celula numerica gravada como texto
+1391,R1,texto convertido em numero,O,'51.2\n4',51.24,celula numerica gravada como texto
+1392,R1,texto convertido em numero,O,'51.2\n4',51.24,celula numerica gravada como texto
+1398,R1,texto convertido em numero,O,'51.2\n4',51.24,celula numerica gravada como texto
+1399,R1,texto convertido em numero,O,'51.2\n4',51.24,celula numerica gravada como texto
+1400,R1,texto convertido em numero,O,'51.2\n4',51.24,celula numerica gravada como texto
+1401,R1,texto convertido em numero,O,'51.2\n4',51.24,celula numerica gravada como texto
+1402,R1,texto convertido em numero,O,'51.2\n4',51.24,celula numerica gravada como texto
+1403,R1,texto convertido em numero,O,'40.4\n0',40.4,celula numerica gravada como texto
+1404,R1,texto convertido em numero,O,'40.4\n0',40.4,celula numerica gravada como texto
+1405,R1,texto convertido em numero,O,'40.4\n0',40.4,celula numerica gravada como texto
+1406,R1,texto convertido em numero,O,'40.4\n0',40.4,celula numerica gravada como texto
+1407,R1,texto convertido em numero,O,'40.4\n0',40.4,celula numerica gravada como texto
+1408,R1,texto convertido em numero,O,'40.4\n0',40.4,celula numerica gravada como texto
+1409,R1,texto convertido em numero,O,'45.1\n0',45.1,celula numerica gravada como texto
+1410,R1,texto convertido em numero,O,'45.1\n0',45.1,celula numerica gravada como texto
+1411,R1,texto convertido em numero,O,'45.1\n0',45.1,celula numerica gravada como texto
+1412,R1,texto convertido em numero,O,'45.1\n0',45.1,celula numerica gravada como texto
+1413,R1,texto convertido em numero,O,'45.1\n0',45.1,celula numerica gravada como texto
+1414,R1,texto convertido em numero,O,'45.1\n0',45.1,celula numerica gravada como texto
+1415,R1,texto convertido em numero,O,'48.0\n3',48.03,celula numerica gravada como texto
+1416,R1,texto convertido em numero,O,'48.0\n3',48.03,celula numerica gravada como texto
+1417,R1,texto convertido em numero,O,'48.0\n3',48.03,celula numerica gravada como texto
+1418,R1,texto convertido em numero,O,'40.1\n0',40.1,celula numerica gravada como texto
+1419,R1,texto convertido em numero,O,'40.1\n0',40.1,celula numerica gravada como texto
+1420,R1,texto convertido em numero,O,'40.1\n0',40.1,celula numerica gravada como texto
+1421,R1,texto convertido em numero,O,'40.1\n0',40.1,celula numerica gravada como texto
+1422,R1,texto convertido em numero,O,'40.1\n0',40.1,celula numerica gravada como texto
+1423,R1,texto convertido em numero,O,'40.1\n0',40.1,celula numerica gravada como texto
+1424,R1,texto convertido em numero,O,'40.1\n0',40.1,celula numerica gravada como texto
+1425,R1,texto convertido em numero,O,'40.1\n0',40.1,celula numerica gravada como texto
+1426,R1,texto convertido em numero,O,'40.1\n0',40.1,celula numerica gravada como texto
+1427,R1,texto convertido em numero,O,'40.1\n0',40.1,celula numerica gravada como texto
+1428,R1,texto convertido em numero,O,'40.1\n0',40.1,celula numerica gravada como texto
+1429,R1,texto convertido em numero,O,'40.1\n0',40.1,celula numerica gravada como texto
+1430,R1,texto convertido em numero,O,'40.1\n0',40.1,celula numerica gravada como texto
+1431,R1,texto convertido em numero,O,'40.1\n0',40.1,celula numerica gravada como texto
+1432,R1,texto convertido em numero,O,'40.1\n0',40.1,celula numerica gravada como texto
+1433,R1,texto convertido em numero,O,'40.1\n0',40.1,celula numerica gravada como texto
+1434,R1,texto convertido em numero,O,'40.1\n0',40.1,celula numerica gravada como texto
+1435,R1,texto convertido em numero,O,'40.1\n0',40.1,celula numerica gravada como texto
+1436,R1,texto convertido em numero,O,'40.1\n0',40.1,celula numerica gravada como texto
+1437,R1,texto convertido em numero,O,'40.1\n0',40.1,celula numerica gravada como texto
+1438,R1,texto convertido em numero,O,'49.1\n8',49.18,celula numerica gravada como texto
+1439,R1,texto convertido em numero,O,'49.1\n8',49.18,celula numerica gravada como texto
+1440,R1,texto convertido em numero,O,'49.1\n8',49.18,celula numerica gravada como texto
+1441,R1,texto convertido em numero,O,'49.1\n8',49.18,celula numerica gravada como texto
+1442,R1,texto convertido em numero,O,'49.1\n8',49.18,celula numerica gravada como texto
+1443,R1,texto convertido em numero,O,'49.1\n8',49.18,celula numerica gravada como texto
+1444,R1,texto convertido em numero,O,'49.1\n8',49.18,celula numerica gravada como texto
+1445,R1,texto convertido em numero,O,'49.1\n8',49.18,celula numerica gravada como texto
+1446,R1,texto convertido em numero,O,'49.1\n8',49.18,celula numerica gravada como texto
+1447,R1,texto convertido em numero,O,'49.1\n8',49.18,celula numerica gravada como texto
+1448,R1,texto convertido em numero,O,'49.1\n8',49.18,celula numerica gravada como texto
+1449,R1,texto convertido em numero,O,'49.1\n8',49.18,celula numerica gravada como texto
+1450,R1,texto convertido em numero,O,'49.1\n8',49.18,celula numerica gravada como texto
+1451,R1,texto convertido em numero,O,'49.1\n8',49.18,celula numerica gravada como texto
+1452,R1,texto convertido em numero,O,'52.9\n1',52.91,celula numerica gravada como texto
+1453,R1,texto convertido em numero,O,'52.9\n1',52.91,celula numerica gravada como texto
+1454,R1,texto convertido em numero,O,'52.9\n1',52.91,celula numerica gravada como texto
+1455,R1,texto convertido em numero,O,'52.9\n1',52.91,celula numerica gravada como texto
+1456,R1,texto convertido em numero,O,'52.9\n1',52.91,celula numerica gravada como texto
+1457,R1,texto convertido em numero,O,'52.9\n1',52.91,celula numerica gravada como texto
+1458,R1,texto convertido em numero,O,'52.9\n1',52.91,celula numerica gravada como texto
+1459,R1,texto convertido em numero,O,'52.9\n1',52.91,celula numerica gravada como texto
+1460,R1,texto convertido em numero,O,'52.9\n1',52.91,celula numerica gravada como texto
+1461,R1,texto convertido em numero,O,'52.9\n1',52.91,celula numerica gravada como texto
+1462,R1,texto convertido em numero,O,'52.9\n1',52.91,celula numerica gravada como texto
+1463,R1,texto convertido em numero,O,'52.9\n1',52.91,celula numerica gravada como texto
+1464,R1,texto convertido em numero,O,'52.9\n1',52.91,celula numerica gravada como texto
+1465,R1,texto convertido em numero,O,'52.9\n1',52.91,celula numerica gravada como texto
+1466,R1,texto convertido em numero,O,'52.9\n1',52.91,celula numerica gravada como texto
+1467,R1,texto convertido em numero,O,'52.9\n1',52.91,celula numerica gravada como texto
+1468,R1,texto convertido em numero,O,'52.9\n1',52.91,celula numerica gravada como texto
+1469,R1,texto convertido em numero,O,'52.9\n1',52.91,celula numerica gravada como texto
+1470,R1,texto convertido em numero,O,'52.9\n1',52.91,celula numerica gravada como texto
+1471,R1,texto convertido em numero,O,'52.9\n1',52.91,celula numerica gravada como texto
+1472,R1,texto convertido em numero,O,'52.9\n1',52.91,celula numerica gravada como texto
+1473,R1,texto convertido em numero,O,'52.9\n1',52.91,celula numerica gravada como texto
+1474,R1,texto convertido em numero,O,'52.9\n1',52.91,celula numerica gravada como texto
+1475,R1,texto convertido em numero,O,'50.5\n8',50.58,celula numerica gravada como texto
+1476,R1,texto convertido em numero,O,'50.5\n8',50.58,celula numerica gravada como texto
+1477,R1,texto convertido em numero,O,'50.5\n8',50.58,celula numerica gravada como texto
+1478,R1,texto convertido em numero,O,'48.8\n0',48.8,celula numerica gravada como texto
+1479,R1,texto convertido em numero,O,'48.8\n0',48.8,celula numerica gravada como texto
+1480,R1,texto convertido em numero,O,'48.8\n0',48.8,celula numerica gravada como texto
+1481,R1,texto convertido em numero,O,'48.8\n0',48.8,celula numerica gravada como texto
+1482,R1,texto convertido em numero,O,'45.9\n0',45.9,celula numerica gravada como texto
+1483,R1,texto convertido em numero,O,'45.9\n0',45.9,celula numerica gravada como texto
+1484,R1,texto convertido em numero,O,'45.9\n0',45.9,celula numerica gravada como texto
+1485,R1,texto convertido em numero,O,'45.9\n0',45.9,celula numerica gravada como texto
+1486,R1,texto convertido em numero,O,'48.2\n8',48.28,celula numerica gravada como texto
+1487,R1,texto convertido em numero,O,'48.2\n8',48.28,celula numerica gravada como texto
+1488,R1,texto convertido em numero,O,'48.2\n8',48.28,celula numerica gravada como texto
+1489,R1,texto convertido em numero,O,'48.2\n8',48.28,celula numerica gravada como texto
+1490,R1,texto convertido em numero,O,'48.2\n8',48.28,celula numerica gravada como texto
+1491,R1,texto convertido em numero,O,'48.2\n8',48.28,celula numerica gravada como texto
+1492,R1,texto convertido em numero,O,'48.2\n8',48.28,celula numerica gravada como texto
+1493,R1,texto convertido em numero,O,'48.2\n8',48.28,celula numerica gravada como texto
+1494,R1,texto convertido em numero,O,'48.2\n8',48.28,celula numerica gravada como texto
+1495,R1,texto convertido em numero,O,'48.2\n8',48.28,celula numerica gravada como texto
+1496,R1,texto convertido em numero,O,'48.2\n8',48.28,celula numerica gravada como texto
+1497,R1,texto convertido em numero,O,'48.2\n8',48.28,celula numerica gravada como texto
+1498,R1,texto convertido em numero,O,'48.2\n8',48.28,celula numerica gravada como texto
+1499,R1,texto convertido em numero,O,'48.2\n8',48.28,celula numerica gravada como texto
+1500,R1,texto convertido em numero,O,'48.2\n8',48.28,celula numerica gravada como texto
+1501,R1,texto convertido em numero,O,'48.2\n8',48.28,celula numerica gravada como texto
+1502,R1,texto convertido em numero,O,'48.2\n8',48.28,celula numerica gravada como texto
+1503,R1,texto convertido em numero,O,'48.2\n8',48.28,celula numerica gravada como texto
+1504,R1,texto convertido em numero,O,'48.2\n8',48.28,celula numerica gravada como texto
+1505,R1,texto convertido em numero,O,'47.7\n1',47.71,celula numerica gravada como texto
+1506,R1,texto convertido em numero,O,'47.7\n1',47.71,celula numerica gravada como texto
+1507,R1,texto convertido em numero,O,'47.7\n1',47.71,celula numerica gravada como texto
+1508,R1,texto convertido em numero,O,'47.7\n1',47.71,celula numerica gravada como texto
+1509,R1,texto convertido em numero,O,'38.6\n0',38.6,celula numerica gravada como texto
+1510,R1,texto convertido em numero,O,'38.6\n0',38.6,celula numerica gravada como texto
+1511,R1,texto convertido em numero,O,'38.6\n0',38.6,celula numerica gravada como texto
+1512,R1,texto convertido em numero,O,'38.6\n0',38.6,celula numerica gravada como texto
+1513,R1,texto convertido em numero,O,'38.6\n0',38.6,celula numerica gravada como texto
+1514,R1,texto convertido em numero,O,'38.6\n0',38.6,celula numerica gravada como texto
+1515,R1,texto convertido em numero,O,'38.6\n0',38.6,celula numerica gravada como texto
+1516,R1,texto convertido em numero,O,'38.6\n0',38.6,celula numerica gravada como texto
+1517,R1,texto convertido em numero,O,'38.6\n0',38.6,celula numerica gravada como texto
+1518,R1,texto convertido em numero,O,'38.6\n0',38.6,celula numerica gravada como texto
+1519,R1,texto convertido em numero,O,'38.6\n0',38.6,celula numerica gravada como texto
+1520,R1,texto convertido em numero,O,'38.6\n0',38.6,celula numerica gravada como texto
+1521,R1,texto convertido em numero,O,'38.6\n0',38.6,celula numerica gravada como texto
+1522,R1,texto convertido em numero,O,'38.6\n0',38.6,celula numerica gravada como texto
+1523,R1,texto convertido em numero,O,'38.6\n0',38.6,celula numerica gravada como texto
+1524,R1,texto convertido em numero,O,'38.6\n0',38.6,celula numerica gravada como texto
+1525,R1,texto convertido em numero,O,'38.6\n0',38.6,celula numerica gravada como texto
+1526,R1,texto convertido em numero,O,'49.3\n0',49.3,celula numerica gravada como texto
+1527,R1,texto convertido em numero,O,'49.3\n0',49.3,celula numerica gravada como texto
+1528,R1,texto convertido em numero,O,'49.3\n0',49.3,celula numerica gravada como texto
+1529,R1,texto convertido em numero,O,'49.3\n0',49.3,celula numerica gravada como texto
+1530,R1,texto convertido em numero,O,'49.3\n0',49.3,celula numerica gravada como texto
+1531,R1,texto convertido em numero,O,'49.3\n0',49.3,celula numerica gravada como texto
+1532,R1,texto convertido em numero,O,'49.3\n0',49.3,celula numerica gravada como texto
+1533,R1,texto convertido em numero,O,'49.3\n0',49.3,celula numerica gravada como texto
+1534,R1,texto convertido em numero,O,'49.3\n0',49.3,celula numerica gravada como texto
+1535,R1,texto convertido em numero,O,'49.3\n0',49.3,celula numerica gravada como texto
+1536,R1,texto convertido em numero,O,'49.3\n0',49.3,celula numerica gravada como texto
+1537,R1,texto convertido em numero,O,'49.3\n0',49.3,celula numerica gravada como texto
+1538,R1,texto convertido em numero,O,'49.3\n0',49.3,celula numerica gravada como texto
+1539,R1,texto convertido em numero,O,'39.1\n0',39.1,celula numerica gravada como texto
+1540,R1,texto convertido em numero,O,'39.1\n0',39.1,celula numerica gravada como texto
+1541,R1,texto convertido em numero,O,'39.1\n0',39.1,celula numerica gravada como texto
+1542,R1,texto convertido em numero,O,'39.1\n0',39.1,celula numerica gravada como texto
+1543,R1,texto convertido em numero,O,'39.1\n0',39.1,celula numerica gravada como texto
+1544,R1,texto convertido em numero,O,'39.1\n0',39.1,celula numerica gravada como texto
+1545,R1,texto convertido em numero,O,'39.1\n0',39.1,celula numerica gravada como texto
+1546,R1,texto convertido em numero,O,'39.1\n0',39.1,celula numerica gravada como texto
+1547,R1,texto convertido em numero,O,'39.1\n0',39.1,celula numerica gravada como texto
+1548,R1,texto convertido em numero,O,'39.1\n0',39.1,celula numerica gravada como texto
+1549,R1,texto convertido em numero,O,'39.1\n0',39.1,celula numerica gravada como texto
+1550,R1,texto convertido em numero,O,'39.1\n0',39.1,celula numerica gravada como texto
+1551,R1,texto convertido em numero,O,'39.1\n0',39.1,celula numerica gravada como texto
+1552,R1,texto convertido em numero,O,'39.1\n0',39.1,celula numerica gravada como texto
+1553,R1,texto convertido em numero,O,'39.1\n0',39.1,celula numerica gravada como texto
+1554,R1,texto convertido em numero,O,'39.1\n0',39.1,celula numerica gravada como texto
+1555,R1,texto convertido em numero,O,'39.1\n0',39.1,celula numerica gravada como texto
+1556,R1,texto convertido em numero,O,'39.1\n0',39.1,celula numerica gravada como texto
+1557,R1,texto convertido em numero,O,'39.1\n0',39.1,celula numerica gravada como texto
+1558,R1,texto convertido em numero,O,'39.1\n0',39.1,celula numerica gravada como texto
+1559,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1560,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1561,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1562,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1563,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1564,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1565,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1566,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1567,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1568,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1569,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1570,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1571,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1572,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1573,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1574,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1575,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1576,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1577,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1578,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1579,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1580,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1581,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1582,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1583,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1584,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1585,R1,texto convertido em numero,O,'47.5\n3',47.53,celula numerica gravada como texto
+1586,R1,texto convertido em numero,O,'48.7\n5',48.75,celula numerica gravada como texto
+1587,R1,texto convertido em numero,O,'48.7\n5',48.75,celula numerica gravada como texto
+1588,R1,texto convertido em numero,O,'48.7\n5',48.75,celula numerica gravada como texto
+1589,R1,texto convertido em numero,O,'48.7\n5',48.75,celula numerica gravada como texto
+1590,R1,texto convertido em numero,O,'48.7\n5',48.75,celula numerica gravada como texto
+1591,R1,texto convertido em numero,O,'48.7\n5',48.75,celula numerica gravada como texto
+1592,R1,texto convertido em numero,O,'48.7\n5',48.75,celula numerica gravada como texto
+1593,R1,texto convertido em numero,O,'48.7\n5',48.75,celula numerica gravada como texto
+1594,R1,texto convertido em numero,O,'48.7\n5',48.75,celula numerica gravada como texto
+1595,R1,texto convertido em numero,O,'48.7\n5',48.75,celula numerica gravada como texto
+1596,R1,texto convertido em numero,O,'48.7\n5',48.75,celula numerica gravada como texto
+1597,R1,texto convertido em numero,O,'48.7\n5',48.75,celula numerica gravada como texto
+1598,R1,texto convertido em numero,O,'48.7\n5',48.75,celula numerica gravada como texto
+1599,R1,texto convertido em numero,O,'42.9\n2',42.92,celula numerica gravada como texto
+1600,R1,texto convertido em numero,O,'42.9\n2',42.92,celula numerica gravada como texto
+1601,R1,texto convertido em numero,O,'42.9\n2',42.92,celula numerica gravada como texto
+1602,R1,texto convertido em numero,O,'42.9\n2',42.92,celula numerica gravada como texto
+1603,R1,texto convertido em numero,O,'42.9\n2',42.92,celula numerica gravada como texto
+1604,R1,texto convertido em numero,O,'42.9\n2',42.92,celula numerica gravada como texto
+1605,R1,texto convertido em numero,O,'42.9\n2',42.92,celula numerica gravada como texto
+1606,R1,texto convertido em numero,O,'42.9\n2',42.92,celula numerica gravada como texto
+1607,R1,texto convertido em numero,O,'40.6\n0',40.6,celula numerica gravada como texto
+1608,R1,texto convertido em numero,O,'40.6\n0',40.6,celula numerica gravada como texto
+1609,R1,texto convertido em numero,O,'40.6\n0',40.6,celula numerica gravada como texto
+1610,R1,texto convertido em numero,O,'40.6\n0',40.6,celula numerica gravada como texto
+1611,R1,texto convertido em numero,O,'40.6\n0',40.6,celula numerica gravada como texto
+1612,R1,texto convertido em numero,O,'40.6\n0',40.6,celula numerica gravada como texto
+1613,R1,texto convertido em numero,O,'43.8\n7',43.87,celula numerica gravada como texto
+1614,R1,texto convertido em numero,O,'43.8\n7',43.87,celula numerica gravada como texto
+1615,R1,texto convertido em numero,O,'43.8\n7',43.87,celula numerica gravada como texto
+1616,R1,texto convertido em numero,O,'43.8\n7',43.87,celula numerica gravada como texto
+1617,R1,texto convertido em numero,O,'43.8\n7',43.87,celula numerica gravada como texto
+1618,R1,texto convertido em numero,O,'43.8\n7',43.87,celula numerica gravada como texto
+1619,R1,texto convertido em numero,O,'43.8\n7',43.87,celula numerica gravada como texto
+1620,R1,texto convertido em numero,O,'43.8\n7',43.87,celula numerica gravada como texto
+1621,R1,texto convertido em numero,O,'43.8\n7',43.87,celula numerica gravada como texto
+1622,R1,texto convertido em numero,O,'43.8\n7',43.87,celula numerica gravada como texto
+1623,R1,texto convertido em numero,O,'44.5\n0',44.5,celula numerica gravada como texto
+1624,R1,texto convertido em numero,O,'44.5\n0',44.5,celula numerica gravada como texto
+1625,R1,texto convertido em numero,O,'44.5\n0',44.5,celula numerica gravada como texto
+1626,R1,texto convertido em numero,O,'44.5\n0',44.5,celula numerica gravada como texto
+1627,R1,texto convertido em numero,O,'34.0\n0',34.0,celula numerica gravada como texto
+1628,R1,texto convertido em numero,O,'34.0\n0',34.0,celula numerica gravada como texto
+1629,R1,texto convertido em numero,O,'34.0\n0',34.0,celula numerica gravada como texto
+1630,R1,texto convertido em numero,O,'34.0\n0',34.0,celula numerica gravada como texto
+1631,R1,texto convertido em numero,O,'34.0\n0',34.0,celula numerica gravada como texto
+1632,R1,texto convertido em numero,O,'47.5\n4',47.54,celula numerica gravada como texto
+1633,R1,texto convertido em numero,O,'47.5\n4',47.54,celula numerica gravada como texto
+1634,R1,texto convertido em numero,O,'47.5\n4',47.54,celula numerica gravada como texto
+1635,R1,texto convertido em numero,O,'47.5\n4',47.54,celula numerica gravada como texto
+1636,R1,texto convertido em numero,O,'47.5\n4',47.54,celula numerica gravada como texto
+1637,R1,texto convertido em numero,O,'47.5\n4',47.54,celula numerica gravada como texto
+1638,R1,texto convertido em numero,O,'47.5\n4',47.54,celula numerica gravada como texto
+1639,R1,texto convertido em numero,O,'47.5\n4',47.54,celula numerica gravada como texto
+1640,R1,texto convertido em numero,O,'43.3\n3',43.33,celula numerica gravada como texto
+1641,R1,texto convertido em numero,O,'43.3\n3',43.33,celula numerica gravada como texto
+1642,R1,texto convertido em numero,O,'43.3\n3',43.33,celula numerica gravada como texto
+1643,R1,texto convertido em numero,O,'43.3\n3',43.33,celula numerica gravada como texto
+1644,R1,texto convertido em numero,O,'43.3\n3',43.33,celula numerica gravada como texto
+1645,R1,texto convertido em numero,O,'43.3\n3',43.33,celula numerica gravada como texto
+1646,R1,texto convertido em numero,O,'43.3\n3',43.33,celula numerica gravada como texto
+1647,R1,texto convertido em numero,O,'43.3\n3',43.33,celula numerica gravada como texto
+1648,R1,texto convertido em numero,O,'43.3\n3',43.33,celula numerica gravada como texto
+1649,R1,texto convertido em numero,O,'43.3\n3',43.33,celula numerica gravada como texto
+1650,R1,texto convertido em numero,O,'43.3\n3',43.33,celula numerica gravada como texto
+1651,R1,texto convertido em numero,O,'51.6\n0',51.6,celula numerica gravada como texto
+1652,R1,texto convertido em numero,O,'51.6\n0',51.6,celula numerica gravada como texto
+1653,R1,texto convertido em numero,O,'51.6\n0',51.6,celula numerica gravada como texto
+1654,R1,texto convertido em numero,O,'51.6\n0',51.6,celula numerica gravada como texto
+1655,R1,texto convertido em numero,O,'51.6\n0',51.6,celula numerica gravada como texto
+1656,R1,texto convertido em numero,O,'51.6\n0',51.6,celula numerica gravada como texto
+1657,R1,texto convertido em numero,O,'51.6\n0',51.6,celula numerica gravada como texto
+1658,R1,texto convertido em numero,O,'51.6\n0',51.6,celula numerica gravada como texto
+1659,R1,texto convertido em numero,O,'51.6\n0',51.6,celula numerica gravada como texto
+1660,R1,texto convertido em numero,O,'51.6\n0',51.6,celula numerica gravada como texto
+1661,R1,texto convertido em numero,O,'51.6\n0',51.6,celula numerica gravada como texto
+1662,R1,texto convertido em numero,O,'51.6\n0',51.6,celula numerica gravada como texto
+1663,R1,texto convertido em numero,O,'35.5\n3',35.53,celula numerica gravada como texto
+1664,R1,texto convertido em numero,O,'35.5\n3',35.53,celula numerica gravada como texto
+1665,R1,texto convertido em numero,O,'35.5\n3',35.53,celula numerica gravada como texto
+1666,R1,texto convertido em numero,O,'35.5\n3',35.53,celula numerica gravada como texto
+1667,R1,texto convertido em numero,O,'35.5\n3',35.53,celula numerica gravada como texto
+1011,R1,texto convertido em numero,GFR,'0.0.5',,celula numerica gravada como texto
+1361,R1,texto convertido em numero,HR,'300.0\n0',300.0,celula numerica gravada como texto
+1362,R1,texto convertido em numero,HR,'300.0\n0',300.0,celula numerica gravada como texto
+1363,R1,texto convertido em numero,HR,'300.0\n0',300.0,celula numerica gravada como texto
+1364,R1,texto convertido em numero,HR,'300.0\n0',300.0,celula numerica gravada como texto
+1365,R1,texto convertido em numero,HR,'300.0\n0',300.0,celula numerica gravada como texto
+1366,R1,texto convertido em numero,HR,'300.0\n0',300.0,celula numerica gravada como texto
+1367,R1,texto convertido em numero,HR,'300.0\n0',300.0,celula numerica gravada como texto
+1368,R1,texto convertido em numero,HR,'300.0\n0',300.0,celula numerica gravada como texto
+1369,R1,texto convertido em numero,HR,'300.0\n0',300.0,celula numerica gravada como texto
+1370,R1,texto convertido em numero,HR,'300.0\n0',300.0,celula numerica gravada como texto
+1371,R1,texto convertido em numero,HR,'300.0\n0',300.0,celula numerica gravada como texto
+1372,R1,texto convertido em numero,HR,'300.0\n0',300.0,celula numerica gravada como texto
+1373,R1,texto convertido em numero,HR,'300.0\n0',300.0,celula numerica gravada como texto
+1374,R1,texto convertido em numero,HR,'300.0\n0',300.0,celula numerica gravada como texto
+1505,R1,texto convertido em numero,HR,'100.0\n0',100.0,celula numerica gravada como texto
+1506,R1,texto convertido em numero,HR,'100.0\n0',100.0,celula numerica gravada como texto
+1507,R1,texto convertido em numero,HR,'100.0\n0',100.0,celula numerica gravada como texto
+1508,R1,texto convertido em numero,HR,'100.0\n0',100.0,celula numerica gravada como texto
+602,R1,texto convertido em numero,char,'53..5',53.5,celula numerica gravada como texto
+1228,R1,texto convertido em numero,char,'31. 99',31.99,celula numerica gravada como texto
+1229,R1,texto convertido em numero,char,'29. 80',29.8,celula numerica gravada como texto
+1230,R1,texto convertido em numero,char,'28. 94',28.94,celula numerica gravada como texto
+1572,R1,texto convertido em numero,char,'32 .77',32.77,celula numerica gravada como texto
+1575,R1,texto convertido em numero,char,'25.4 1',25.41,celula numerica gravada como texto
+1228,R1,texto convertido em numero,oil,'43. 71',43.71,celula numerica gravada como texto
+1229,R1,texto convertido em numero,oil,'47. 20',47.2,celula numerica gravada como texto
+1230,R1,texto convertido em numero,oil,'49. 94',49.94,celula numerica gravada como texto
+143,R2,linha removida,,,,repeticao exata de linha anterior
+148,R2,linha removida,,,,repeticao exata de linha anterior
+155,R2,linha removida,,,,repeticao exata de linha anterior
+188,R2,linha removida,,,,repeticao exata de linha anterior
+333,R2,linha removida,,,,repeticao exata de linha anterior
+337,R2,linha removida,,,,repeticao exata de linha anterior
+583,R2,linha removida,,,,repeticao exata de linha anterior
+54,R3,temperatura convertida de K para C,T,466.0,192.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+55,R3,temperatura convertida de K para C,T,547.0,273.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+56,R3,temperatura convertida de K para C,T,650.0,376.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+57,R3,temperatura convertida de K para C,T,749.0,475.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+58,R3,temperatura convertida de K para C,T,846.0,572.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+59,R3,temperatura convertida de K para C,T,950.0,676.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+60,R3,temperatura convertida de K para C,T,1050.0,776.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+61,R3,temperatura convertida de K para C,T,1150.0,876.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+62,R3,temperatura convertida de K para C,T,1250.0,976.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+63,R3,temperatura convertida de K para C,T,466.0,192.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+64,R3,temperatura convertida de K para C,T,547.0,273.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+65,R3,temperatura convertida de K para C,T,650.0,376.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+66,R3,temperatura convertida de K para C,T,749.0,475.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+67,R3,temperatura convertida de K para C,T,846.0,572.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+68,R3,temperatura convertida de K para C,T,950.0,676.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+69,R3,temperatura convertida de K para C,T,1050.0,776.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+70,R3,temperatura convertida de K para C,T,1150.0,876.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+71,R3,temperatura convertida de K para C,T,1250.0,976.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+72,R3,temperatura convertida de K para C,T,466.0,192.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+73,R3,temperatura convertida de K para C,T,547.0,273.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+74,R3,temperatura convertida de K para C,T,650.0,376.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+75,R3,temperatura convertida de K para C,T,749.0,475.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+76,R3,temperatura convertida de K para C,T,846.0,572.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+77,R3,temperatura convertida de K para C,T,950.0,676.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+78,R3,temperatura convertida de K para C,T,1050.0,776.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+79,R3,temperatura convertida de K para C,T,1150.0,876.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+80,R3,temperatura convertida de K para C,T,1250.0,976.85,a fonte informa 950 a 1250 K (10.1016/j.jaap.2004.07.003)
+54,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+55,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+56,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+57,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+58,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+59,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+60,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+61,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+62,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+63,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+64,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+65,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+66,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+67,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+68,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+69,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+70,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+71,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+72,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+73,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+74,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+75,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+76,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+77,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+78,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+79,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+80,R4,codigo do estudo corrigido,study,4,128,linhas da serie de Demirbas (2004) gravadas com outro codigo
+81,R5,linha removida,T,697.0,,temperatura sem correspondencia verificavel na fonte
+82,R5,linha removida,T,697.0,,temperatura sem correspondencia verificavel na fonte
+83,R5,linha removida,T,697.0,,temperatura sem correspondencia verificavel na fonte
+84,R5,linha removida,T,697.0,,temperatura sem correspondencia verificavel na fonte
+85,R5,linha removida,T,697.0,,temperatura sem correspondencia verificavel na fonte
+86,R5,linha removida,T,697.0,,temperatura sem correspondencia verificavel na fonte
+87,R5,linha removida,T,697.0,,temperatura sem correspondencia verificavel na fonte
+88,R5,linha removida,T,697.0,,temperatura sem correspondencia verificavel na fonte
+89,R5,linha removida,T,697.0,,temperatura sem correspondencia verificavel na fonte
+90,R5,linha removida,T,697.0,,temperatura sem correspondencia verificavel na fonte
+91,R5,linha removida,T,697.0,,temperatura sem correspondencia verificavel na fonte
+92,R5,linha removida,T,697.0,,temperatura sem correspondencia verificavel na fonte
+54,R6,linha removida,T,192.85000000000002,,temperatura abaixo de 200 C
+63,R6,linha removida,T,192.85000000000002,,temperatura abaixo de 200 C
+72,R6,linha removida,T,192.85000000000002,,temperatura abaixo de 200 C
+373,R4,codigo do estudo corrigido,study,21,22,linhas contiguas da mesma amostra com o codigo do estudo vizinho
+374,R4,codigo do estudo corrigido,study,21,22,linhas contiguas da mesma amostra com o codigo do estudo vizinho
+394,R4,codigo do estudo corrigido,study,24,25,linhas contiguas da mesma amostra com o codigo do estudo vizinho
+395,R4,codigo do estudo corrigido,study,24,25,linhas contiguas da mesma amostra com o codigo do estudo vizinho
+476,R4,codigo do estudo corrigido,study,31,30,linhas contiguas da mesma amostra com o codigo do estudo vizinho
+477,R4,codigo do estudo corrigido,study,32,30,linhas contiguas da mesma amostra com o codigo do estudo vizinho
+478,R4,codigo do estudo corrigido,study,33,30,linhas contiguas da mesma amostra com o codigo do estudo vizinho
+479,R4,codigo do estudo corrigido,study,34,30,linhas contiguas da mesma amostra com o codigo do estudo vizinho
+480,R4,codigo do estudo corrigido,study,35,30,linhas contiguas da mesma amostra com o codigo do estudo vizinho
+516,R4,codigo do estudo corrigido,study,21,20,linhas contiguas da mesma amostra com o codigo do estudo vizinho
+517,R4,codigo do estudo corrigido,study,21,20,linhas contiguas da mesma amostra com o codigo do estudo vizinho
+814,R4,codigo do estudo corrigido,study,51,52,linhas contiguas da mesma amostra com o codigo do estudo vizinho
+815,R4,codigo do estudo corrigido,study,51,52,linhas contiguas da mesma amostra com o codigo do estudo vizinho
+1452,R4,codigo do estudo corrigido,study,103,104,linhas contiguas da mesma amostra com o codigo do estudo vizinho
+1453,R4,codigo do estudo corrigido,study,103,104,linhas contiguas da mesma amostra com o codigo do estudo vizinho
+1526,R4,codigo do estudo corrigido,study,109,110,linhas contiguas da mesma amostra com o codigo do estudo vizinho
+1527,R4,codigo do estudo corrigido,study,109,110,linhas contiguas da mesma amostra com o codigo do estudo vizinho
+1559,R4,codigo do estudo corrigido,study,111,112,linhas contiguas da mesma amostra com o codigo do estudo vizinho
+1560,R4,codigo do estudo corrigido,study,111,112,linhas contiguas da mesma amostra com o codigo do estudo vizinho
+1607,R4,codigo do estudo corrigido,study,114,115,linhas contiguas da mesma amostra com o codigo do estudo vizinho
+1626,R4,codigo do estudo corrigido,study,119,118,linhas contiguas da mesma amostra com o codigo do estudo vizinho
+428,R7,nome da biomassa corrigido,feedstock,Rice Husk,Rice Straw,a fonte estudou outro residuo da mesma cultura
+429,R7,nome da biomassa corrigido,feedstock,Rice Husk,Rice Straw,a fonte estudou outro residuo da mesma cultura
+430,R7,nome da biomassa corrigido,feedstock,Rice Husk,Rice Straw,a fonte estudou outro residuo da mesma cultura
+431,R7,nome da biomassa corrigido,feedstock,Rice Husk,Rice Straw,a fonte estudou outro residuo da mesma cultura
+432,R7,nome da biomassa corrigido,feedstock,Rice Husk,Rice Straw,a fonte estudou outro residuo da mesma cultura
+363,R7,nome da biomassa corrigido,feedstock,Corncob,Corn Stover,a fonte estudou outro residuo da mesma cultura
+364,R7,nome da biomassa corrigido,feedstock,Corncob,Corn Stover,a fonte estudou outro residuo da mesma cultura
+365,R7,nome da biomassa corrigido,feedstock,Corncob,Corn Stover,a fonte estudou outro residuo da mesma cultura
+414,R7,nome da biomassa corrigido,feedstock,Rice Husk,Rice Straw,a fonte estudou outro residuo da mesma cultura
+415,R7,nome da biomassa corrigido,feedstock,Rice Husk,Rice Straw,a fonte estudou outro residuo da mesma cultura
+416,R7,nome da biomassa corrigido,feedstock,Rice Husk,Rice Straw,a fonte estudou outro residuo da mesma cultura
+417,R7,nome da biomassa corrigido,feedstock,Rice Husk,Rice Straw,a fonte estudou outro residuo da mesma cultura
+418,R7,nome da biomassa corrigido,feedstock,Rice Husk,Rice Straw,a fonte estudou outro residuo da mesma cultura
+419,R7,nome da biomassa corrigido,feedstock,Rice Husk,Rice Straw,a fonte estudou outro residuo da mesma cultura
+420,R7,nome da biomassa corrigido,feedstock,Rice Husk,Rice Straw,a fonte estudou outro residuo da mesma cultura
+508,R8,rendimento de biochar removido,char,17.68,,"abaixo do minimo informado pela fonte (30,51%)"
+1141,R9,rendimento de bio-oleo removido,oil,27.5,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+1142,R9,rendimento de bio-oleo removido,oil,29.8,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+1143,R9,rendimento de bio-oleo removido,oil,31.5,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+1144,R9,rendimento de bio-oleo removido,oil,29.7,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+1145,R9,rendimento de bio-oleo removido,oil,29.4,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+1146,R9,rendimento de bio-oleo removido,oil,30.7,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+1147,R9,rendimento de bio-oleo removido,oil,31.2,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+1148,R9,rendimento de bio-oleo removido,oil,32.2,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+1149,R9,rendimento de bio-oleo removido,oil,31.1,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+1150,R9,rendimento de bio-oleo removido,oil,30.4,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+1151,R9,rendimento de bio-oleo removido,oil,31.6,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+1152,R9,rendimento de bio-oleo removido,oil,32.6,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+1153,R9,rendimento de bio-oleo removido,oil,33.8,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+1154,R9,rendimento de bio-oleo removido,oil,32.4,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+1155,R9,rendimento de bio-oleo removido,oil,31.7,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+1156,R9,rendimento de bio-oleo removido,oil,34.1,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+1157,R9,rendimento de bio-oleo removido,oil,35.9,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+1158,R9,rendimento de bio-oleo removido,oil,34.2,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+1159,R9,rendimento de bio-oleo removido,oil,32.9,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+499,R9,rendimento de bio-oleo removido,oil,14.23,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+500,R9,rendimento de bio-oleo removido,oil,18.18,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+501,R9,rendimento de bio-oleo removido,oil,18.58,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+502,R9,rendimento de bio-oleo removido,oil,17.51,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+503,R9,rendimento de bio-oleo removido,oil,17.39,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+810,R9,rendimento de bio-oleo removido,oil,29.7973,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+811,R9,rendimento de bio-oleo removido,oil,33.2432,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+812,R9,rendimento de bio-oleo removido,oil,39.527,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+813,R9,rendimento de bio-oleo removido,oil,35.2703,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+830,R9,rendimento de bio-oleo removido,oil,35.0658,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+831,R9,rendimento de bio-oleo removido,oil,38.9737,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+832,R9,rendimento de bio-oleo removido,oil,34.0,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+833,R9,rendimento de bio-oleo removido,oil,29.9342,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+834,R9,rendimento de bio-oleo removido,oil,32.016,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+835,R9,rendimento de bio-oleo removido,oil,30.992,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+836,R9,rendimento de bio-oleo removido,oil,30.0,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+837,R9,rendimento de bio-oleo removido,oil,30.032,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+838,R9,rendimento de bio-oleo removido,oil,34.0385,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+839,R9,rendimento de bio-oleo removido,oil,31.0577,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+840,R9,rendimento de bio-oleo removido,oil,29.0385,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+841,R9,rendimento de bio-oleo removido,oil,20.0,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+975,R9,rendimento de bio-oleo removido,oil,19.7805,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+976,R9,rendimento de bio-oleo removido,oil,21.0488,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+977,R9,rendimento de bio-oleo removido,oil,21.5,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+978,R9,rendimento de bio-oleo removido,oil,21.0,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+979,R9,rendimento de bio-oleo removido,oil,19.8515,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+980,R9,rendimento de bio-oleo removido,oil,20.0495,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+981,R9,rendimento de bio-oleo removido,oil,20.8416,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+982,R9,rendimento de bio-oleo removido,oil,20.0,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+983,R9,rendimento de bio-oleo removido,oil,22.2679,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+984,R9,rendimento de bio-oleo removido,oil,22.8995,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+985,R9,rendimento de bio-oleo removido,oil,21.3493,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+986,R9,rendimento de bio-oleo removido,oil,20.0861,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+987,R9,rendimento de bio-oleo removido,oil,22.4402,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+988,R9,rendimento de bio-oleo removido,oil,23.1292,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+989,R9,rendimento de bio-oleo removido,oil,21.9809,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+990,R9,rendimento de bio-oleo removido,oil,20.3732,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+991,R9,rendimento de bio-oleo removido,oil,21.177,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+992,R9,rendimento de bio-oleo removido,oil,22.2105,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+993,R9,rendimento de bio-oleo removido,oil,20.7751,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+994,R9,rendimento de bio-oleo removido,oil,19.6842,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+995,R9,rendimento de bio-oleo removido,oil,19.799,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+996,R9,rendimento de bio-oleo removido,oil,22.0383,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+997,R9,rendimento de bio-oleo removido,oil,19.3971,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+998,R9,rendimento de bio-oleo removido,oil,17.1005,,divergencia sistematica com a extracao independente (liquido total e fase organica)
+815,R9,rendimento de bio-oleo removido,oil,27.6,,divergencia isolada acima de 2 pontos com a extracao independente
+816,R9,rendimento de bio-oleo removido,oil,26.93,,divergencia isolada acima de 2 pontos com a extracao independente
+847,R9,rendimento de bio-oleo removido,oil,31.5455,,divergencia isolada acima de 2 pontos com a extracao independente
+851,R9,rendimento de bio-oleo removido,oil,33.3636,,divergencia isolada acima de 2 pontos com a extracao independente
+1388,R9,rendimento de bio-oleo removido,oil,46.26,,divergencia isolada acima de 2 pontos com a extracao independente

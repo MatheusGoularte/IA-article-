@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rendimento da pirólise com ensaio próprio</title>
+<style>
+:root{--tinta:#1d2421;--suave:#5b6661;--linha:#cfd6d2;--fundo:#f4f6f4;--acao:#8a3b12;--papel:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--tinta);font:16px/1.5 "Segoe UI",Arial,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:28px 18px 48px}
+h1{font-size:1.65rem;line-height:1.2;margin:0 0 6px}
+h2{font-size:1.05rem;margin:0 0 10px}
+p{margin:0 0 12px}.suave{color:var(--suave);font-size:.92rem}
+.grade{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:20px;margin-top:20px}
+section{background:var(--papel);border:1px solid var(--linha);border-radius:6px;padding:18px;min-width:0}
+fieldset{border:0;padding:0;margin:0 0 18px}legend{font-weight:600;padding:0;margin-bottom:6px}
+.op{display:flex;gap:18px}.op label{display:flex;gap:6px;align-items:center;min-height:44px}
+.cab,.linha{display:grid;grid-template-columns:1fr 1fr 44px;gap:8px;align-items:center}
+.cab{font-size:.85rem;color:var(--suave)}.linha{margin-bottom:8px}
+input[type=text]{width:100%;height:44px;padding:0 10px;font:inherit;border:1px solid #8b9691;border-radius:4px;background:#fff;color:inherit}
+input[aria-invalid=true]{border:2px solid #b00020}
+button{font:inherit;height:44px;border-radius:4px;border:1px solid #8b9691;background:#fff;color:inherit;cursor:pointer}
+button:disabled{opacity:.4;cursor:default}
+#mais{width:100%}
+:focus-visible{outline:3px solid #2468a8;outline-offset:1px}
+#valor{font-size:2.5rem;font-weight:700;line-height:1.1;color:var(--acao)}
+#aviso{border-left:4px solid #b7791f;padding:2px 0 2px 10px;margin-top:10px}#aviso:empty{display:none}
+svg{width:100%;height:auto;display:block;margin-top:14px}
+@media(max-width:760px){.grade{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<h1>Rendimento da pirólise com ensaio próprio</h1>
+<p>Informe de um a cinco ensaios da mesma biomassa, feitos no mesmo reator, e a temperatura que quer estimar.</p>
+<div class="grade">
+<section aria-label="Dados de entrada">
+<fieldset><legend>Produto</legend><div class="op"><label><input type="radio" name="p" value="char" checked> Biochar</label><label><input type="radio" name="p" value="oil"> Bio-óleo</label></div></fieldset>
+<fieldset><legend>Seus ensaios</legend><div class="cab"><span>Temperatura (°C)</span><span>Rendimento (%)</span><span></span></div><div id="ensaios"></div><button type="button" id="mais">Adicionar ensaio</button></fieldset>
+<fieldset><legend><label for="alvo">Temperatura a prever (°C)</label></legend><input type="text" inputmode="decimal" id="alvo" value="400"></fieldset>
+<p class="suave">Os valores iniciais são um exemplo. Se puder escolher, faça o primeiro ensaio perto de 500 °C.</p>
+</section>
+<section>
+<h2 id="rotulo"></h2>
+<div aria-live="polite"><div id="valor"></div><p id="faixa"></p><p id="aviso"></p></div>
+<svg id="graf" viewBox="0 0 640 420" role="img" aria-label="Curva do rendimento previsto entre 300 e 800 °C"></svg>
+<p class="suave">Linha: regra térmica ajustada aos seus ensaios. Área: faixa que conteve 80% dos erros na validação. Círculos: seus ensaios. Losango: previsão.</p>
+</section>
+</div>
+<p class="suave" style="margin-top:20px">Regra ajustada com 1.528 rendimentos de biochar e 1.262 de bio-óleo da literatura (base de Abaei, 10.5281/zenodo.13645157, corrigida). Estimativa para triagem, ainda sem revisão por pares. Não substitui o ensaio na condição final. Os dados digitados ficam no seu aparelho.</p>
+</main>
+<script>
+const COEF={char:[-2.8264393833489816,3.616977784583834,-3.320480137021505],oil:[0.07598675283167249,-2.948428588847681,2.4464644403025484]};
+const Q80={char:[6.57506,5.87406,5.58292,5.58292,5.10974],oil:[7.03,6.41936,6.03196,6.03196,5.89132]};
+const NOME={char:"biochar",oil:"bio-óleo"};
+const PADRAO={char:"30",oil:"45"};
+const f=(T,b)=>{const z=(T-500)/100,m=Math.max(z,0);return b[0]*z+b[1]*z*z+b[2]*m*m};
+const nivel=(e,b)=>e.reduce((s,[T,Y])=>s+Y-f(T,b),0)/e.length;
+const limita=v=>Math.min(100,Math.max(0,v));
+const br=v=>v.toFixed(1).replace(".",",");
+const ler=s=>{s=s.trim().replace(",",".");return s===""||isNaN(s)?NaN:Number(s)};
+const $=i=>document.getElementById(i);
+const caixa=$("ensaios");
+function nova(T="",Y=""){
+  const l=document.createElement("div");l.className="linha";
+  l.innerHTML='<input type="text" inputmode="decimal" class="t" aria-label="Temperatura do ensaio em graus Celsius"><input type="text" inputmode="decimal" class="y" aria-label="Rendimento do ensaio em por cento"><button type="button" aria-label="Remover ensaio">×</button>';
+  l.children[0].value=T;l.children[1].value=Y;
+  l.children[2].onclick=()=>{l.remove();calcula()};
+  caixa.append(l);return l;
+}
+function marca(i,ruim){i.setAttribute("aria-invalid",ruim)}
+function calcula(){
+  const p=document.querySelector("[name=p]:checked").value,b=COEF[p],ls=[...caixa.children],e=[];
+  let erro=false;
+  ls.forEach(l=>{
+    const [i,j,x]=l.children,T=ler(i.value),Y=ler(j.value),vazio=!i.value.trim()&&!j.value.trim();
+    const r1=!vazio&&!(T>=200&&T<=1000),r2=!vazio&&!(Y>=0&&Y<=100);
+    marca(i,r1);marca(j,r2);x.disabled=ls.length===1;
+    if(r1||r2)erro=true;else if(!vazio)e.push([T,Y]);
+  });
+  $("mais").disabled=ls.length>=5;
+  const A=ler($("alvo").value),ra=!(A>=200&&A<=1000);marca($("alvo"),ra);
+  $("rotulo").textContent="Rendimento previsto de "+NOME[p];
+  if(erro||ra||!e.length){
+    $("valor").textContent="–";$("faixa").textContent="Preencha temperaturas entre 200 e 1000 °C e rendimentos entre 0 e 100%.";$("aviso").textContent="";$("graf").innerHTML="";return;
+  }
+  const a=nivel(e,b),q=Q80[p][e.length-1],bruto=a+f(A,b),v=limita(bruto),av=[];
+  $("valor").textContent=br(v)+"%";
+  $("faixa").textContent=`Entre ${br(limita(bruto-q))} e ${br(limita(bruto+q))}% a ${String(A).replace(".",",")} °C, com ${e.length} ${e.length>1?"ensaios":"ensaio"}.`;
+  if(bruto<0||bruto>100)av.push("A conta saiu do intervalo de 0 a 100% e foi limitada. Confira os ensaios.");
+  if(A<300||A>800)av.push("Há poucos dados fora de 300 a 800 °C, e o erro pode ser maior.");
+  if(Math.min(...e.map(([T])=>Math.abs(T-A)))>200)av.push("O ensaio mais próximo está a mais de 200 °C da temperatura prevista, distância em que o erro aumentou na validação.");
+  $("aviso").textContent=av.join(" ");
+  desenha(a,b,q,e,A,v,p);
+}
+function desenha(a,b,q,e,A,v,p){
+  const x0=Math.min(300,A,...e.map(d=>d[0])),x1=Math.max(800,A,...e.map(d=>d[0])),n=120,Ts=[...Array(n+1)].map((_,i)=>x0+(x1-x0)*i/n);
+  const y=T=>a+f(T,b),alto=Ts.map(T=>limita(y(T)+q)),baixo=Ts.map(T=>limita(y(T)-q));
+  const m0=Math.max(0,Math.floor(Math.min(...baixo,...e.map(d=>d[1]))/10)*10),m1=Math.min(100,Math.ceil(Math.max(...alto,...e.map(d=>d[1]))/10)*10);
+  const L=70,R=622,C=16,B=358,X=T=>L+(T-x0)/(x1-x0)*(R-L),Y=w=>B-(w-m0)/(m1-m0)*(B-C);
+  let s="";const passo=m1-m0>60?20:10;
+  for(let T=Math.ceil(x0/100)*100;T<=x1;T+=100)s+=`<line x1="${X(T)}" x2="${X(T)}" y1="${C}" y2="${B}" stroke="#d4d9d6"/><path d="M${X(T)} ${B}v-7M${X(T)} ${C}v7" stroke="#1d2421" stroke-width="1.6"/><text x="${X(T)}" y="${B+22}" text-anchor="middle">${T}</text>`;
+  for(let w=m0;w<=m1;w+=passo)s+=`<line x1="${L}" x2="${R}" y1="${Y(w)}" y2="${Y(w)}" stroke="#d4d9d6"/><path d="M${L} ${Y(w)}h7M${R} ${Y(w)}h-7" stroke="#1d2421" stroke-width="1.6"/><text x="${L-9}" y="${Y(w)+5}" text-anchor="end">${w}</text>`;
+  const linha=Ts.map((T,i)=>(i?"L":"M")+X(T).toFixed(1)+" "+Y(limita(y(T))).toFixed(1)).join("");
+  s+=`<path d="${Ts.map((T,i)=>(i?"L":"M")+X(T).toFixed(1)+" "+Y(alto[i]).toFixed(1)).join("")}${[...Ts].reverse().map((T,i)=>"L"+X(T).toFixed(1)+" "+Y(baixo[n-i]).toFixed(1)).join("")}Z" fill="#8a3b12" opacity=".18"/><path d="${linha}" fill="none" stroke="#8a3b12" stroke-width="3"/>`;
+  e.forEach(([T,w])=>s+=`<circle cx="${X(T)}" cy="${Y(w)}" r="8" fill="url(#esf)"/>`);
+  s+=`<path d="M${X(A)} ${Y(v)-11}l10 11l-10 11l-10 -11Z" fill="#fff" stroke="#1d2421" stroke-width="2.6"/><rect x="${L}" y="${C}" width="${R-L}" height="${B-C}" fill="none" stroke="#1d2421" stroke-width="1.8"/>`;
+  s+=`<text x="${(L+R)/2}" y="${B+50}" text-anchor="middle">Temperatura (°C)</text><text transform="translate(20 ${(C+B)/2}) rotate(-90)" text-anchor="middle">Rendimento de ${NOME[p]} (%)</text>`;
+  $("graf").innerHTML='<defs><radialGradient id="esf" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#6c7a74"/><stop offset="1" stop-color="#1d2421"/></radialGradient></defs><g font-size="16" font-weight="600" fill="#1d2421" font-family="Segoe UI,Arial,sans-serif">'+s+"</g>";
+}
+let mexeu=false;
+nova("500",PADRAO.char);
+document.querySelector("main").addEventListener("input",ev=>{
+  if(ev.target.name==="p"&&!mexeu)caixa.children[0].children[1].value=PADRAO[ev.target.value];
+  else if(ev.target.name!=="p")mexeu=true;
+  calcula();
+});
+$("mais").onclick=()=>{mexeu=true;nova().children[0].focus();calcula()};
+calcula();
+</script>
+</body>
+</html>
