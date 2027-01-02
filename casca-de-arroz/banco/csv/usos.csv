@@ -84,8 +84,8 @@ W4403311131,10.58694/20.500.12479/2733,B20+SiO2,diesel engine fuel,nano-silica a
 W4403311131,10.58694/20.500.12479/2733,B20+SiO2,diesel engine fuel,nano-silica additive,,NOx emission reduction,10,%,,leitura automática
 W4403311131,10.58694/20.500.12479/2733,B100+SiO2,diesel engine fuel,nano-silica additive,,PM emission reduction,21.1,%,,leitura automática
 W4403311131,10.58694/20.500.12479/2733,B100+SiO2,diesel engine fuel,nano-silica additive,,HRR,119.45,J/oCA,,leitura automática
-W2770700518,,SiO2NPs,nanofiller in Epoxy/SiO2 –nanocomposites,thermal treatment of the rice husk at 400°C followed by acidic treatment and then thermal treatment of the ash at 650°C,,average particle diameters,53,nm,,leitura automática
-W2770700518,,Epoxy/SiO2NPs nanocomposites,nanofiller in Epoxy/SiO2 –nanocomposites,thermal treatment of the rice husk at 400°C followed by acidic treatment and then thermal treatment of the ash at 650°C,,tensile strength,18.12,MPa,16,leitura automática
+W2770700518,,SiO2NPs,nanofiller in Epoxy/SiO2 –nanocomposites,"thermal 400 °C, acid, thermal 650 °C",,average particle diameters,53,nm,,leitura automática
+W2770700518,,Epoxy/SiO2NPs nanocomposites,nanofiller in Epoxy/SiO2 –nanocomposites,"thermal 400 °C, acid, thermal 650 °C",,tensile strength,18.12,MPa,16,leitura automática
 W4360854466,10.1007/s13399-023-04060-9,SA-Sim,Pb(II) removal,rice husk ash,,surface area,298,m2/g,,leitura automática
 W4360854466,10.1007/s13399-023-04060-9,SA-Sim,Pb(II) removal,rice husk ash,,average pore size,9.2,nm,,leitura automática
 W4360854466,10.1007/s13399-023-04060-9,SA-Sim,Pb(II) removal,rice husk ash,,average pore volume,0.75,cm3/g,,leitura automática
@@ -496,7 +496,7 @@ W7213577488,10.5281/zenodo.22835070,lignin,"chemical, construction, and composit
 W7213577488,10.5281/zenodo.22835070,silica,"chemical, construction, and composite materials industries",alkaline treatment,,potential,,,,leitura automática
 W7168031490,10.5281/zenodo.21313685,RHC1,cellulose,ultrasound-assisted alkali treatment and hydrogen peroxide bleaching,,cellulose yield,35.04,mg/g,,leitura automática
 W7168031490,10.5281/zenodo.21313685,RHC2,cellulose,"ethanol dewaxing, 3% NaOH alkali treatment, autoclaving and hydrogen peroxide bleaching",,cellulose yield,47.54,mg/g,,leitura automática
-W7168031490,10.5281/zenodo.21313685,RHC3,cellulose,"thermal pretreatment, Soxhlet extraction, 5% NaOH alkali treatment, repeated autoclaving and peracetic acid bleaching",,cellulose yield,70.72,mg/g,,leitura automática
+W7168031490,10.5281/zenodo.21313685,RHC3,cellulose,"thermal, Soxhlet, 5% NaOH, autoclave, peracetic acid",,cellulose yield,70.72,mg/g,,leitura automática
 W7170171856,10.33394/hjkk.v14i3.21118,zeolite X (bleached),catalytic converter,bleaching,,crystallinity,73.39,% de cristalindade (XRD),,leitura automática
 W7170171856,10.33394/hjkk.v14i3.21118,zeolite X (bleached),catalytic converter,bleaching,,CO reduction,65.5,%,51.61,leitura automática
 W7170171856,10.33394/hjkk.v14i3.21118,zeolite X (bleached),catalytic converter,bleaching,,HC reduction,67.07,%,69.95,leitura automática
@@ -3629,8 +3629,8 @@ W4408238838,10.1080/01932691.2025.2474618,GpO-Cu,degradação de rhodamine B,cal
 W4408238838,10.1080/01932691.2025.2474618,GpO-Cu,degradação de rhodamine B,calcinação e oxidação,,tamanho de partícula de cobre,20,nm,,leitura automática
 W4411782558,10.56042/ijct.v32i3.10465,PRH hydrogel,removal of methylene blue dye,plain rice husk,,MB adsorption capacity,315,mg/g,85,leitura automática
 W4411782558,10.56042/ijct.v32i3.10465,MRH hydrogel,removal of methylene blue dye,modified rice husk,,MB adsorption capacity,333,mg/g,90,leitura automática
-W7103980445,10.5281/zenodo.17518659,ACRH,Methylene Blue Dye (MBD) removal,carbonization and KOH activation,,removal effectiveness of safranin dye (SD) and methylene blue dye (MBD) was found to be decreased from 99% to 91% and 99.5% to 88% respectively using ACRH,99,%,20,leitura automática
-W7103980445,10.5281/zenodo.17518659,ACRH,Methylene Blue Dye (MBD) removal,carbonization and KOH activation,,removal effectiveness of safranin dye (SD) and methylene blue dye (MBD) was found to be decreased from 99% to 91% and 99.5% to 88% respectively using ACRH,88,%,80,leitura automática
+W7103980445,10.5281/zenodo.17518659,ACRH,Methylene Blue Dye (MBD) removal,carbonization and KOH activation,,dye removal (safranin and methylene blue),99,%,20,leitura automática
+W7103980445,10.5281/zenodo.17518659,ACRH,Methylene Blue Dye (MBD) removal,carbonization and KOH activation,,dye removal (safranin and methylene blue),88,%,80,leitura automática
 W4408915164,10.20961/alchemy.21.1.91934.53-63,Fe3O4@SiO2-TMPDT,water purification filtration,combustion,,adsorption capacity Pb(II),11.76,mg/g,,leitura automática
 W7203971760,10.2478/9788368412017-050,catalytic converter,CO gas absorption capacity,,,53.22 %,53.22,%,,leitura automática
 W7203971760,10.2478/9788368412017-050,catalytic converter,HC gas absorption capacity,,,56.29 %,56.29,%,,leitura automática
@@ -4829,15 +4829,15 @@ W4394829244,10.55164/ajstr.v27i1.250741,RHA-NH2,adsorção,grafting method with 
 W4394829244,10.55164/ajstr.v27i1.250741,RHA-NH2,adsorção,grafting method with 3-APTES,,pore diameter,3.28,nm,,leitura automática
 W4394829244,10.55164/ajstr.v27i1.250741,RHA-NH2,adsorção,grafting method with 3-APTES,,pore volume,0.2,cm3 g-1,,leitura automática
 W4394829244,10.55164/ajstr.v27i1.250741,RHA-NH2,adsorção,grafting method with 3-APTES,,adsorption capacity of acid blue 225,82,mg/g,,leitura automática
-W4401756921,10.17308/sorpchrom.2023.23/11319,Fe3O4/C,extração de ácidos clorofenoxiacéticos e seus metabólitos,"burning at 600ºС, grinding in a planetary mill and mixing the resulting coal in solution with FeCl3 and FeSO4 in an alkaline medium at a temperature of 70ºC",,área superficial específica,892,m2/g,,leitura automática
-W4401756921,10.17308/sorpchrom.2023.23/11319,Fe3O4/C,extração de ácidos clorofenoxiacéticos e seus metabólitos,"burning at 600ºС, grinding in a planetary mill and mixing the resulting coal in solution with FeCl3 and FeSO4 in an alkaline medium at a temperature of 70ºC",,volume de poros,0.2945,cm3/g,,leitura automática
-W4401756921,10.17308/sorpchrom.2023.23/11319,Fe3O4/C,extração de ácidos clorofenoxiacéticos e seus metabólitos,"burning at 600ºС, grinding in a planetary mill and mixing the resulting coal in solution with FeCl3 and FeSO4 in an alkaline medium at a temperature of 70ºC",,tamanho médio de poro,2.24,nm,,leitura automática
-W4401756921,10.17308/sorpchrom.2023.23/11319,Fe3O4/C,extração de ácidos clorofenoxiacéticos e seus metabólitos,"burning at 600ºС, grinding in a planetary mill and mixing the resulting coal in solution with FeCl3 and FeSO4 in an alkaline medium at a temperature of 70ºC",,taxa de recuperação,87.5,%,,leitura automática
-W4401756921,10.17308/sorpchrom.2023.23/11319,Fe3O4/C,extração de ácidos clorofenoxiacéticos e seus metabólitos,"burning at 600ºС, grinding in a planetary mill and mixing the resulting coal in solution with FeCl3 and FeSO4 in an alkaline medium at a temperature of 70ºC",,capacidade de sorção CP,318.1,mg/g,,leitura automática
-W4401756921,10.17308/sorpchrom.2023.23/11319,Fe3O4/C,extração de ácidos clorofenoxiacéticos e seus metabólitos,"burning at 600ºС, grinding in a planetary mill and mixing the resulting coal in solution with FeCl3 and FeSO4 in an alkaline medium at a temperature of 70ºC",,capacidade de sorção CP,352.2,mg/g,,leitura automática
-W4401756921,10.17308/sorpchrom.2023.23/11319,Fe3O4/C,extração de ácidos clorofenoxiacéticos e seus metabólitos,"burning at 600ºС, grinding in a planetary mill and mixing the resulting coal in solution with FeCl3 and FeSO4 in an alkaline medium at a temperature of 70ºC",,capacidade de sorção CP,382.5,mg/g,,leitura automática
-W4401756921,10.17308/sorpchrom.2023.23/11319,Fe3O4/C,extração de ácidos clorofenoxiacéticos e seus metabólitos,"burning at 600ºС, grinding in a planetary mill and mixing the resulting coal in solution with FeCl3 and FeSO4 in an alkaline medium at a temperature of 70ºC",,capacidade de sorção CP,512.2,mg/g,,leitura automática
-W4401756921,10.17308/sorpchrom.2023.23/11319,Fe3O4/C,extração de ácidos clorofenoxiacéticos e seus metabólitos,"burning at 600ºС, grinding in a planetary mill and mixing the resulting coal in solution with FeCl3 and FeSO4 in an alkaline medium at a temperature of 70ºC",,capacidade de sorção CP,482.5,mg/g,,leitura automática
+W4401756921,10.17308/sorpchrom.2023.23/11319,Fe3O4/C,extração de ácidos clorofenoxiacéticos e seus metabólitos,"burning at 600 °C, milling, FeCl3/FeSO4 in alkaline medium at 70 °C",,área superficial específica,892,m2/g,,leitura automática
+W4401756921,10.17308/sorpchrom.2023.23/11319,Fe3O4/C,extração de ácidos clorofenoxiacéticos e seus metabólitos,"burning at 600 °C, milling, FeCl3/FeSO4 in alkaline medium at 70 °C",,volume de poros,0.2945,cm3/g,,leitura automática
+W4401756921,10.17308/sorpchrom.2023.23/11319,Fe3O4/C,extração de ácidos clorofenoxiacéticos e seus metabólitos,"burning at 600 °C, milling, FeCl3/FeSO4 in alkaline medium at 70 °C",,tamanho médio de poro,2.24,nm,,leitura automática
+W4401756921,10.17308/sorpchrom.2023.23/11319,Fe3O4/C,extração de ácidos clorofenoxiacéticos e seus metabólitos,"burning at 600 °C, milling, FeCl3/FeSO4 in alkaline medium at 70 °C",,taxa de recuperação,87.5,%,,leitura automática
+W4401756921,10.17308/sorpchrom.2023.23/11319,Fe3O4/C,extração de ácidos clorofenoxiacéticos e seus metabólitos,"burning at 600 °C, milling, FeCl3/FeSO4 in alkaline medium at 70 °C",,capacidade de sorção CP,318.1,mg/g,,leitura automática
+W4401756921,10.17308/sorpchrom.2023.23/11319,Fe3O4/C,extração de ácidos clorofenoxiacéticos e seus metabólitos,"burning at 600 °C, milling, FeCl3/FeSO4 in alkaline medium at 70 °C",,capacidade de sorção CP,352.2,mg/g,,leitura automática
+W4401756921,10.17308/sorpchrom.2023.23/11319,Fe3O4/C,extração de ácidos clorofenoxiacéticos e seus metabólitos,"burning at 600 °C, milling, FeCl3/FeSO4 in alkaline medium at 70 °C",,capacidade de sorção CP,382.5,mg/g,,leitura automática
+W4401756921,10.17308/sorpchrom.2023.23/11319,Fe3O4/C,extração de ácidos clorofenoxiacéticos e seus metabólitos,"burning at 600 °C, milling, FeCl3/FeSO4 in alkaline medium at 70 °C",,capacidade de sorção CP,512.2,mg/g,,leitura automática
+W4401756921,10.17308/sorpchrom.2023.23/11319,Fe3O4/C,extração de ácidos clorofenoxiacéticos e seus metabólitos,"burning at 600 °C, milling, FeCl3/FeSO4 in alkaline medium at 70 °C",,capacidade de sorção CP,482.5,mg/g,,leitura automática
 W7218098362,,papan partikel,densidade,,,densidade,0.8531,g/cm3,,leitura automática
 W7218098362,,papan partikel,papan partikel,,,kadar air,4.12,%,,leitura automática
 W7218098362,,papan partikel,papan partikel,,,water absorption after 2 hours,11.26,%,,leitura automática

@@ -4705,7 +4705,7 @@ W7216479320,,4,Kuriak Kusuik,calcination,,queima,,,600,300,,silica ash,,,,95.521
 W7216479320,,5,Anak Daro,calcination,,queima,,,600,300,,silica ash,5.5,,,94.055,sim,não,leitura automática,"sílica, % da casca",sim
 W7216479320,,6,Cisokan,calcination,,queima,,,600,300,,silica ash,,,,95.615,sim,não,leitura automática,,sim
 W7216479320,,7,IR-42,calcination,,queima,,,600,300,,silica ash,,,,95.759,sim,não,leitura automática,,sim
-W4317530683,10.1007/s10973-022-11927-y,1,Alkali-modified rice husks,alkaline,NaOH,NaOH,4,mass%,,60,20,"Alkali-modifed rice husks were then washed in reverse osmosis water until a neutral PH was obtained. Samples were then dried for 48 h at room temperature and then, oven-dried at 60 °C overnight",,,,,não,não,leitura automática,,
+W4317530683,10.1007/s10973-022-11927-y,1,Alkali-modified rice husks,alkaline,NaOH,NaOH,4,mass%,,60,20,washed and dried alkali-treated husk,,,,,não,não,leitura automática,,
 W4403585553,10.3390/jcs8100427,1,R1,alkaline,NaOH,NaOH,5,%,,240,15,,,,,,sim,não,leitura automática,,
 W4403585553,10.3390/jcs8100427,2,R1,washing,H2O,,,,,,,,,,,,sim,não,leitura automática,,
 W4403585553,10.3390/jcs8100427,3,R1,acid,acetic acid,acetico,,,,,,,,,,,sim,não,leitura automática,,
