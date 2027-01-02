@@ -1,0 +1,77 @@
+﻿id,DOI,ordem da etapa,coluna,valor antes,valor depois,motivo
+W4414513725,10.29303/jpm.v20i6.9632,1,remoção de lignina (%),89.52,(apagado),"rendimento em massa, não remoção"
+W4414513725,10.29303/jpm.v20i6.9632,2,remoção de lignina (%),80.91,(apagado),"rendimento em massa, não remoção"
+W4414513725,10.29303/jpm.v20i6.9632,3,remoção de lignina (%),72.32,(apagado),"rendimento em massa, não remoção"
+W4414513725,10.29303/jpm.v20i6.9632,4,remoção de lignina (%),42.56,(apagado),"rendimento em massa, não remoção"
+W4414513725,10.29303/jpm.v20i6.9632,5,remoção de lignina (%),40.15,(apagado),"rendimento em massa, não remoção"
+W4414513725,10.29303/jpm.v20i6.9632,6,remoção de lignina (%),38.15,(apagado),"rendimento em massa, não remoção"
+W2981018029,,16,remoção de lignina (%),100,(apagado),valor citado de outro trabalho
+W7223068170,10.34198/ejcs.13426.30.425443,4,remoção de lignina (%),62,(apagado),"perda de massa, não remoção de lignina"
+PPRPPR1246551,10.21203/rs.3.rs-9816112/v1,1,remoção de lignina (%),90,(apagado),premissa de simulação
+W7217392227,,1,remoção de lignina (%),92,(apagado),"é pureza da sílica, não remoção de lignina"
+W7217392227,,2,remoção de lignina (%),96.1,(apagado),"é pureza da sílica, não remoção de lignina"
+W7217392227,,3,remoção de lignina (%),96.5,(apagado),"é pureza da sílica, não remoção de lignina"
+W7217392227,,4,remoção de lignina (%),95.2,(apagado),"é pureza da sílica, não remoção de lignina"
+W7217392227,,5,remoção de lignina (%),96.1,(apagado),"é pureza da sílica, não remoção de lignina"
+W7217392227,,6,remoção de lignina (%),95.7,(apagado),"é pureza da sílica, não remoção de lignina"
+W7217392227,,7,remoção de lignina (%),96.2,(apagado),"é pureza da sílica, não remoção de lignina"
+W4224272975,10.51662/jiae.v2i1.40,4,remoção de lignina (%),22.01,(apagado),outra biomassa
+W3209458342,10.3389/fmats.2021.733109,1,remoção de lignina (%),34,(apagado),"teor residual, não remoção"
+W3209458342,10.3389/fmats.2021.733109,2,remoção de lignina (%),34,(apagado),"teor residual, não remoção"
+PMC9418020,10.1039/d1na00668a,2,remoção de lignina (%),19,(apagado),sem apoio no trecho
+W2913646527,10.30598/ijcr.2019.6-lah,11,remoção de sílica (%),41.81,(apagado),sem apoio no trecho
+W7162387707,,9,remoção de sílica (%),97.5,(apagado),sem apoio no trecho
+W7162387707,,10,remoção de sílica (%),97.5,(apagado),sem apoio no trecho
+W7162387707,,11,remoção de sílica (%),97.5,(apagado),sem apoio no trecho
+W7116742387,10.24425/amm.2025.156243,2,remoção de sílica (%),22.43,(apagado),"aumento do teor, não remoção"
+W4409036633,10.52714/dthu.14.5.2025.1531,3,remoção de sílica (%),5.45,(apagado),"aumento do teor, não remoção"
+W7124539702,10.59188/jurnalsostech.v6i1.32658,3,remoção de sílica (%),96.97,(apagado),calculado do teor residual
+MED33869855,10.1016/j.heliyon.2021.e06631,6,remoção de sílica (%),32,(apagado),"teor residual, não remoção"
+MED33869855,10.1016/j.heliyon.2021.e06631,7,remoção de sílica (%),0.294,(apagado),"teor residual, não remoção"
+W4395701029,10.21009/jrskt.091.01,3,remoção de sílica (%),0,(apagado),sem apoio no trecho
+W2423194305,10.20964/2016.07.09,3,remoção de sílica (%),26,(apagado),"perda de massa, não remoção de sílica"
+W7138981497,10.1007/s10450-026-00687-y,4,remoção de sílica (%),30,(apagado),"perda de massa, não remoção de sílica"
+MED28793605,10.3390/ma8105346,6,remoção de sílica (%),23,(apagado),"extração em cinza, outra medida"
+W8436307,,15,remoção de sílica (%),80,(apagado),"purificação de silício, não sílica da casca"
+W8436307,,16,remoção de sílica (%),3,(apagado),"purificação de silício, não sílica da casca"
+W8436307,,17,remoção de sílica (%),0.5,(apagado),"purificação de silício, não sílica da casca"
+W8436307,,23,remoção de sílica (%),81,(apagado),"purificação de silício, não sílica da casca"
+W8436307,,24,remoção de sílica (%),47.9,(apagado),"purificação de silício, não sílica da casca"
+W8436307,,25,remoção de sílica (%),49.2,(apagado),"purificação de silício, não sílica da casca"
+W4414513725,10.29303/jpm.v20i6.9632,1,rendimento (%),44.8,89.52,"rendimento sobre a casca inicial, estava em remoção de lignina"
+W4414513725,10.29303/jpm.v20i6.9632,1,rendimento de quê,não definido,celulose ou polpa,classe do rendimento
+W4414513725,10.29303/jpm.v20i6.9632,2,rendimento (%),40.5,80.91,"rendimento sobre a casca inicial, estava em remoção de lignina"
+W4414513725,10.29303/jpm.v20i6.9632,2,rendimento de quê,não definido,celulose ou polpa,classe do rendimento
+W4414513725,10.29303/jpm.v20i6.9632,3,rendimento (%),36.2,72.32,"rendimento sobre a casca inicial, estava em remoção de lignina"
+W4414513725,10.29303/jpm.v20i6.9632,3,rendimento de quê,não definido,celulose ou polpa,classe do rendimento
+W4414513725,10.29303/jpm.v20i6.9632,4,rendimento (%),21.3,42.56,"rendimento sobre a casca inicial, estava em remoção de lignina"
+W4414513725,10.29303/jpm.v20i6.9632,4,rendimento de quê,não definido,nanocelulose,classe do rendimento
+W4414513725,10.29303/jpm.v20i6.9632,5,rendimento (%),20.1,40.15,"rendimento sobre a casca inicial, estava em remoção de lignina"
+W4414513725,10.29303/jpm.v20i6.9632,5,rendimento de quê,não definido,nanocelulose,classe do rendimento
+W4414513725,10.29303/jpm.v20i6.9632,6,rendimento (%),19.1,38.15,"rendimento sobre a casca inicial, estava em remoção de lignina"
+W4414513725,10.29303/jpm.v20i6.9632,6,rendimento de quê,não definido,nanocelulose,classe do rendimento
+W4401705891,10.35812/cellulosechemtechnol.2024.58.42,1,rendimento (%),42.8,57.2,"42,8% é a perda de massa; rendimento = 100 - perda"
+W4401705891,10.35812/cellulosechemtechnol.2024.58.42,8,rendimento (%),54.3,45.7,"54,3% é a perda de massa; rendimento = 100 - perda"
+W7217392227,,1,pureza (%),,92,"pureza da sílica, estava em remoção de lignina"
+W7217392227,,2,pureza (%),,96.1,"pureza da sílica, estava em remoção de lignina"
+W7217392227,,3,pureza (%),,96.5,"pureza da sílica, estava em remoção de lignina"
+W7217392227,,4,pureza (%),,95.2,"pureza da sílica, estava em remoção de lignina"
+W7217392227,,5,pureza (%),,96.1,"pureza da sílica, estava em remoção de lignina"
+W7217392227,,6,pureza (%),,95.7,"pureza da sílica, estava em remoção de lignina"
+W7217392227,,7,pureza (%),,96.2,"pureza da sílica, estava em remoção de lignina"
+W3008578437,10.37761/rsqp.v85i3.245,5,remoção de lignina (%),5.3,29.5,"5,3 é a diferença em pontos (18,02 para 12,7%); remoção relativa = 29,5%"
+W7135112118,10.11606/t.75.1997.tde-10032026-100133,1,operação,pyrolysis,organosolv,"polpação com etanol e água, não pirólise"
+W7135112118,10.11606/t.75.1997.tde-10032026-100133,2,operação,pyrolysis,organosolv,"polpação com etanol e água, não pirólise"
+W7135112118,10.11606/t.75.1997.tde-10032026-100133,3,operação,pyrolysis,organosolv,"polpação com etanol e água, não pirólise"
+W7135112118,10.11606/t.75.1997.tde-10032026-100133,4,operação,pyrolysis,organosolv,"polpação com etanol e água, não pirólise"
+W2193533348,10.3329/bjsir.v50i4.25835,3,ordem,3,9,"ordem do fluxograma do artigo: lixívia ácida, pirólise, extração alcalina"
+W2193533348,10.3329/bjsir.v50i4.25835,4,ordem,4,10,"ordem do fluxograma do artigo: lixívia ácida, pirólise, extração alcalina"
+W2193533348,10.3329/bjsir.v50i4.25835,5,ordem,5,11,"ordem do fluxograma do artigo: lixívia ácida, pirólise, extração alcalina"
+W2193533348,10.3329/bjsir.v50i4.25835,6,ordem,6,3,"ordem do fluxograma do artigo: lixívia ácida, pirólise, extração alcalina"
+W2193533348,10.3329/bjsir.v50i4.25835,7,ordem,7,4,"ordem do fluxograma do artigo: lixívia ácida, pirólise, extração alcalina"
+W2193533348,10.3329/bjsir.v50i4.25835,8,ordem,8,5,"ordem do fluxograma do artigo: lixívia ácida, pirólise, extração alcalina"
+W2193533348,10.3329/bjsir.v50i4.25835,9,ordem,9,6,"ordem do fluxograma do artigo: lixívia ácida, pirólise, extração alcalina"
+W2193533348,10.3329/bjsir.v50i4.25835,10,ordem,10,7,"ordem do fluxograma do artigo: lixívia ácida, pirólise, extração alcalina"
+W2193533348,10.3329/bjsir.v50i4.25835,11,ordem,11,8,"ordem do fluxograma do artigo: lixívia ácida, pirólise, extração alcalina"
+W2044225487,10.9767/bcrec.5.2.793.63-67,9,rendimento (%),82.5,75,"8,25 g de sílica de 11 g de cinza"
+W2044225487,10.9767/bcrec.5.2.793.63-67,10,rendimento (%),96,73.8,"9,60 g de sílica de 13 g de cinza"

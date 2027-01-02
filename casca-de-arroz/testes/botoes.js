@@ -1,0 +1,5 @@
+// Clica em todos os botões de sugestão, a partir de milhares de perguntas, e vê se algum leva a resposta ruim.
+const fs=require("fs"),{criarMotor,nome}=require("../app/motor.js"),{rng,gera}=require("./gerar.js"),d=f=>JSON.parse(fs.readFileSync("../app/"+f));const so=d("sorteios.json");for(const k in so)so[k]=so[k].slice(0,100);
+const M=criarMotor({modelo:d("modelo.json"),sorteios:so,artigos:d("artigos.json")}),R=rng(77),ruim={},vistos=new Set();let n=0;
+for(let i=0;i<+process.argv[2];i++){M.limpar();let a=M.responder(gera(R).q);for(let p=0;p<8;p++){const b=a.filter(x=>x.t==="sug").flatMap(x=>x.i).concat((a.find(x=>x.t==="rotas")?.i||[]).map(x=>`Quanto rende ${nome(x.r)}?`));if(!b.length)break;const q=b[Math.floor(R()*b.length)];vistos.add(q);a=M.responder(q);n++;const t=a.filter(x=>x.t==="p").map(x=>x.s).join(" ");if(/não entendi|Para qual produto|undefined|Não achei nenhum|dados suficientes/i.test(t)||/NaN/.test(t)||(/^Quanto rende/.test(q)&&!/Com [\d.,]+ k?g de casca|não consigo calcular/.test(t)))ruim[q]=t.slice(0,90)}}
+console.log(n,"cliques,",vistos.size,"botões diferentes, ruins:",Object.keys(ruim).length,ruim);

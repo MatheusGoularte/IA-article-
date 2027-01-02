@@ -4,6 +4,8 @@ Base de dados corrigida, rotinas, resultados e aplicativo para estimar o rendime
 
 > Versão preliminar, ainda sem revisão por pares.
 
+> Este repositório também guarda a [IA da casca de arroz](casca-de-arroz/), que é outro trabalho.
+
 ## Aplicativo
 
 Baixe o arquivo `index.html` e abra no navegador. Ele funciona sem internet e não envia dados.

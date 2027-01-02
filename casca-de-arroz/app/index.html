@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IA da casca de arroz</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17110a);--ink:light-dark(#22160b,#f6ecd9);--mut:light-dark(#6b5a47,#b9a88f);--palha:light-dark(#f5c542,#b98a14);--sobre:#22160b;--linha:light-dark(#e6dccb,#3a2d1d);--eu:light-dark(#22160b,#f5c542);--euT:light-dark(#fff,#22160b);--azul:light-dark(#1f5fa8,#7db4ef);--campo:light-dark(#fbf6ea,#221a10)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;display:flex;flex-direction:column;overflow:hidden}
+button,input{font:inherit;color:inherit}button{cursor:pointer}a{color:var(--azul)}:focus-visible{outline:3px solid var(--azul);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{background:var(--palha);color:var(--sobre);flex:none;position:relative;overflow:hidden}
+.topo{max-width:860px;margin:auto;padding:12px 16px;display:flex;align-items:center;gap:12px;position:relative}
+.topo b{font-size:18px;font-weight:700;flex:1}.topo button{min-height:44px;padding:0 16px;border:2px solid var(--sobre);border-radius:22px;background:none;font-weight:600;color:var(--sobre)}
+.capa{max-width:860px;margin:auto;padding:8px 16px 28px;position:relative}
+.capa h1{font-size:clamp(32px,7vw,52px);line-height:1.05;margin:0 0 12px;max-width:11em;font-weight:700;text-wrap:balance}.capa p{margin:0;max-width:34em;font-size:17px}
+#graos{position:absolute;right:-30px;bottom:-40px;width:min(46%,380px);height:auto}
+body.conversa .capa,body.conversa #graos{display:none}
+main{flex:1;overflow-y:auto;overscroll-behavior:contain}
+#lista{max-width:860px;margin:auto;padding:20px 16px 8px;display:flex;flex-direction:column;gap:18px}
+.eu{align-self:flex-end;max-width:85%;background:var(--eu);color:var(--euT);padding:10px 16px;border-radius:20px 20px 4px 20px;overflow-wrap:anywhere}
+.ia{display:flex;flex-direction:column;gap:14px}.ia>p{margin:0;max-width:66ch}
+.sug{display:flex;flex-wrap:wrap;gap:8px}.sug button{min-height:44px;padding:8px 16px;border:1.5px solid var(--linha);border-radius:22px;background:var(--campo);text-align:left;font-weight:500}.sug button:hover{border-color:var(--ink)}
+.rota{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;font-weight:600}.rota span{padding:3px 11px;border-radius:14px;color:#fff;font-size:15px}.rota i{font-style:normal;color:var(--mut)}
+ol.rotas{list-style:none;margin:0;padding:0}ol.rotas li{border-top:1px solid var(--linha)}ol.rotas li:last-child{border-bottom:1px solid var(--linha)}
+ol.rotas button{width:100%;border:0;background:none;padding:12px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;text-align:left;align-items:center}ol.rotas button:hover{background:var(--campo)}
+ol.rotas em{font-style:normal;font-weight:700;font-size:18px}ol.rotas small{grid-column:1/-1;color:var(--mut);font-size:14px}
+.barra{display:flex;height:34px;border-radius:6px;overflow:hidden;background:var(--linha)}.barra s{display:block;height:100%;text-decoration:none;color:#fff;font-size:14px;font-weight:600;line-height:34px;text-align:center;overflow:hidden;white-space:nowrap}
+.linhas{display:grid;gap:7px}.linhas div{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:10px;align-items:center;font-size:15px}.linhas u{text-decoration:none;display:flex;flex-wrap:wrap;align-items:center;gap:0 8px}.linhas u s{height:18px;border-radius:3px;text-decoration:none;flex:none}.linhas u b{font-weight:600;white-space:nowrap}.linhas u small{color:var(--mut);font-size:13px;white-space:nowrap}
+figure{margin:0}figcaption{font-size:14px;color:var(--mut);margin-top:6px}
+.passos{margin:0;padding:0;list-style:none;display:grid;gap:8px}.passos li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
+ul.arts{margin:0;padding:0;list-style:none}ul.arts li{padding:8px 0;border-top:1px solid var(--linha);font-size:15px;line-height:1.4;overflow-wrap:anywhere}ul.arts small{color:var(--mut);font-size:14px}.mais{min-height:44px;background:none;border:0;padding:0;font-weight:600;text-decoration:underline;text-align:left}
+form{flex:none;border-top:1px solid var(--linha);background:var(--bg);padding:10px 16px max(10px,env(safe-area-inset-bottom))}
+form div{max-width:860px;margin:auto;display:flex;gap:8px}#q{flex:1;min-height:50px;border:2px solid var(--ink);border-radius:25px;padding:0 20px;background:var(--bg);font-size:16px}#ir{min-height:50px;border:0;border-radius:25px;padding:0 22px;background:var(--palha);color:var(--sobre);font-weight:700}#ir:disabled{opacity:.5}
+form p{max-width:860px;margin:6px auto 0;font-size:13px;color:var(--mut);text-align:center}
+@media(max-width:560px){#graos{width:52%;bottom:-62px}.capa{padding-bottom:88px}.capa h1{max-width:8em}.linhas div{grid-template-columns:minmax(0,7em) minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header>
+  <svg id="graos" viewBox="0 0 380 300" aria-hidden="true"></svg>
+  <div class="topo"><b>IA da casca de arroz</b><button id="nova" type="button">Nova conversa</button></div>
+  <div class="capa"><h1>O que dá para fazer com casca de arroz?</h1><p>Pergunte por um produto, uma rota ou uma condição. A resposta vem de 1.347 artigos científicos e de um balanço de massa.</p></div>
+</header>
+<main id="rolo"><div id="lista" aria-live="polite"><div class="ia" id="inicio"><p id="estado">Carregando o modelo…</p></div></div></main>
+<form id="f"><div><input id="q" autocomplete="off" maxlength="300" placeholder="Ex.: como faço sílica sem queimar?" aria-label="Sua pergunta"><button id="ir" disabled>Enviar</button></div><p>As massas são estimativas da literatura, não resultado de ensaio. Confira os artigos antes de usar.</p></form>
+<script src="motor.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

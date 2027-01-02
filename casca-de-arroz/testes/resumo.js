@@ -1,0 +1,4 @@
+const fs=require("fs"),T={},X={};let n=0,f=0,nl=0,fl=0;for(const a of fs.readdirSync(".").filter(x=>/^res_\d+\.json$/.test(x))){const r=JSON.parse(fs.readFileSync(a));n+=r.n;for(const k in r.T){T[k]=T[k]||[0,0];T[k][0]+=r.T[k][0];T[k][1]+=r.T[k][1];f+=r.T[k][1];if(!k.endsWith("*")){nl+=r.T[k][0];fl+=r.T[k][1]}}for(const k in r.X){X[k]=X[k]||{n:0,ex:[]};X[k].n+=r.X[k].n;X[k].ex.push(...r.X[k].ex)}}
+console.log(`total ${n}, falhas ${f} (${(100*f/n).toFixed(2)}%) | sem erro de digitação: ${nl}, falhas ${fl} (${(100*fl/nl).toFixed(2)}%)`);
+console.log(Object.entries(T).sort().map(([k,v])=>`${k} ${(100*v[1]/v[0]).toFixed(1)}%`).join("  "));const E=+process.argv[2]||6;
+for(const [k,v] of Object.entries(X).sort((a,b)=>b[1].n-a[1].n).slice(0,+process.argv[3]||30)){const s=v.ex.length/E;console.log("\n"+v.n,k);for(let i=0;i<Math.min(E,v.ex.length);i++)console.log("   ",v.ex[Math.floor(i*Math.max(1,s))].trim())}
